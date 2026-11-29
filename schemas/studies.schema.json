@@ -1,0 +1,115 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/studies.schema.json",
+ "title": "studies",
+ "description": "The research programme: studies the lab proposes, each closing a named gap.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "approach",
+     "approvals",
+     "comparator",
+     "cost",
+     "duration",
+     "gap",
+     "id",
+     "partners",
+     "phase",
+     "question",
+     "readouts",
+     "refs",
+     "title",
+     "why",
+     "widget"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Study identifier, ST01 onwards.",
+      "pattern": "^ST[0-9]{2,}$"
+     },
+     "phase": {
+      "type": "integer",
+      "description": "0 computational or field · 1 frog tissue and cells · 2 inbred mice · 3 human tissue or spaceflight.",
+      "enum": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "title": {
+      "type": "string",
+      "description": "Study title."
+     },
+     "question": {
+      "type": "string",
+      "description": "The research question."
+     },
+     "gap": {
+      "type": "array",
+      "description": "Claim (C), parameter (V) or gate the study closes."
+     },
+     "why": {
+      "type": "string",
+      "description": "Why it matters."
+     },
+     "approach": {
+      "type": "string",
+      "description": "The approach, at the level of design rather than bench procedure."
+     },
+     "readouts": {
+      "type": "array",
+      "description": "What would be measured."
+     },
+     "comparator": {
+      "type": "string",
+      "description": "The control or comparison."
+     },
+     "approvals": {
+      "type": "array",
+      "description": "Approvals required before it starts."
+     },
+     "cost": {
+      "type": "string",
+      "description": "$ under $25,000 · $$ $25,000–250,000 · $$$ over $250,000.",
+      "enum": [
+       "$",
+       "$$",
+       "$$$"
+      ]
+     },
+     "duration": {
+      "type": "string",
+      "description": "Expected duration."
+     },
+     "widget": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "description": "Lab instrument that models it, if any."
+     },
+     "refs": {
+      "type": "array",
+      "description": "Supporting sources."
+     },
+     "partners": {
+      "type": "array",
+      "description": "Laboratories whose work it builds on (L identifiers)."
+     }
+    }
+   }
+  }
+ }
+}

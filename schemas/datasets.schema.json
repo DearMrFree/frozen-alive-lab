@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/datasets.schema.json",
+ "title": "datasets",
+ "description": "Databases, accessions and datasets the lab uses.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "access",
+     "holds",
+     "id",
+     "identifier",
+     "note",
+     "resource",
+     "verified"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "D01 onwards."
+     },
+     "resource": {
+      "type": "string",
+      "description": "Resource."
+     },
+     "identifier": {
+      "type": "string",
+      "description": "Accession, key or query."
+     },
+     "holds": {
+      "type": "string",
+      "description": "What it holds."
+     },
+     "verified": {
+      "type": "string",
+      "description": "How and when it was verified."
+     },
+     "access": {
+      "type": "string",
+      "description": "Where to get it."
+     },
+     "note": {
+      "type": "string",
+      "description": "Notes."
+     }
+    }
+   }
+  }
+ }
+}

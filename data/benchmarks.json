@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Published preservation records (validation targets). Durations in hours as reported."
+ },
+ "items": [
+  {
+   "id": "frog",
+   "label": "Wood frog, whole body, in the wild",
+   "system": "Lithobates sylvaticus (Alaska)",
+   "method": "Natural freeze tolerance",
+   "temp_c": -6.3,
+   "hours": 4632,
+   "outcome": "100 % survival after 193 ± 11 days frozen (n = 18); field minima to −18.1 °C",
+   "ref": "P19",
+   "verified": "Verified"
+  },
+  {
+   "id": "scs_heart",
+   "label": "Human heart, static cold storage (clinical practice)",
+   "system": "Human heart",
+   "method": "Static cold storage",
+   "temp_c": 4.0,
+   "hours": 6,
+   "outcome": "Typical clinical limit ~4–6 h (founders' compendium; general practice)",
+   "ref": "",
+   "verified": "Not re-checked"
+  },
+  {
+   "id": "berendsen",
+   "label": "Rat liver supercooled",
+   "system": "Rat liver",
+   "method": "Supercooling (3-OMG + PEG)",
+   "temp_c": -6.0,
+   "hours": 96,
+   "outcome": "All 3-day recipients survived; ~58 % survival with 4-day livers",
+   "ref": "P21",
+   "verified": "Verified"
+  },
+  {
+   "id": "devries",
+   "label": "Human liver supercooled",
+   "system": "Human liver (discarded)",
+   "method": "Supercooling",
+   "temp_c": -4.0,
+   "hours": 27,
+   "outcome": "Ex vivo life extended by 27 h; assessed by perfusion, not transplant",
+   "ref": "P35",
+   "verified": "Verified"
+  },
+  {
+   "id": "que",
+   "label": "Mouse heart supercooled",
+   "system": "Mouse heart",
+   "method": "Supercooling",
+   "temp_c": -8.0,
+   "hours": 144,
+   "outcome": "Graft revival after 144 h; long-term survival after 96 h",
+   "ref": "P37",
+   "verified": "Verified"
+  },
+  {
+   "id": "tessier",
+   "label": "Rat liver partially frozen",
+   "system": "Rat liver",
+   "method": "Partial freezing",
+   "temp_c": -15.0,
+   "hours": 120,
+   "outcome": "Up to 5 days at −10 to −15 °C; recovery tested by perfusion",
+   "ref": "P43",
+   "verified": "Verified"
+  },
+  {
+   "id": "ozgur",
+   "label": "Rat liver partially frozen (optimised)",
+   "system": "Rat liver",
+   "method": "Partial freezing",
+   "temp_c": -15.0,
+   "hours": 240,
+   "outcome": "10 days; judged by a 2-h simulated transplant (n = 3), not a transplant",
+   "ref": "P53",
+   "verified": "Verified"
+  },
+  {
+   "id": "botea",
+   "label": "Pig liver isochoric supercooling",
+   "system": "Pig liver",
+   "method": "Isochoric supercooling",
+   "temp_c": -2.0,
+   "hours": 48,
+   "outcome": "Held 48 h without ice; no transplant",
+   "ref": "P45",
+   "verified": "Verified"
+  },
+  {
+   "id": "powellpalm",
+   "label": "Human cardiac microtissue isochoric",
+   "system": "Engineered human heart tissue",
+   "method": "Isochoric supercooling",
+   "temp_c": null,
+   "hours": 72,
+   "outcome": "Revived after 1–3 days",
+   "ref": "P39",
+   "verified": "Verified"
+  },
+  {
+   "id": "filz",
+   "label": "Rat hindlimb supercooled",
+   "system": "Rat hindlimb (VCA)",
+   "method": "Supercooling",
+   "temp_c": null,
+   "hours": 48,
+   "outcome": "Orthotopic transplant after 48 h",
+   "ref": "P54",
+   "verified": "Not re-checked"
+  },
+  {
+   "id": "han",
+   "label": "Rat kidney vitrified + nanowarmed",
+   "system": "Rat kidney",
+   "method": "Vitrification + nanowarming",
+   "temp_c": null,
+   "hours": 2400,
+   "outcome": "Stored up to 100 days; life-sustaining transplant",
+   "ref": "P44",
+   "verified": "Verified"
+  }
+ ]
+}

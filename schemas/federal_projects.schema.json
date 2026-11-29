@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/federal_projects.schema.json",
+ "title": "federal_projects",
+ "description": "US federal awards in and around the field.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "agency",
+     "amount",
+     "award",
+     "end",
+     "id",
+     "pis",
+     "relevance",
+     "source",
+     "start",
+     "status",
+     "title"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "F01 onwards."
+     },
+     "agency": {
+      "type": "string",
+      "description": "Agency and mechanism."
+     },
+     "award": {
+      "type": "string",
+      "description": "Award number."
+     },
+     "title": {
+      "type": "string",
+      "description": "Title."
+     },
+     "pis": {
+      "type": "string",
+      "description": "Principal investigators."
+     },
+     "start": {
+      "type": "string",
+      "description": "Start date."
+     },
+     "end": {
+      "type": "string",
+      "description": "End date."
+     },
+     "amount": {
+      "type": "string",
+      "description": "Amount, with its source."
+     },
+     "status": {
+      "type": "string",
+      "description": "Status and how it was confirmed."
+     },
+     "relevance": {
+      "type": "string",
+      "description": "Why it is tracked."
+     },
+     "source": {
+      "type": "string",
+      "description": "Where the record lives."
+     }
+    }
+   }
+  }
+ }
+}

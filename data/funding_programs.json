@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "updated": "2026-11-28"
+ },
+ "items": [
+  {
+   "id": "FP01",
+   "program": "ATP-Bio Engineering Research Center",
+   "agency": "US National Science Foundation",
+   "focus": "Biopreservation of cells to whole organisms",
+   "size": "$41.9M obligated, Sep 2020 – Aug 2030 (NSF Award API); launched as $26M over 5 years",
+   "status": "Active to 31 Aug 2030",
+   "relevance": "Partner for research, education and outreach",
+   "verified": "Verified (NSF Award API, 28 Nov 2026)",
+   "url": "https://research.umn.edu/news/26-million-nsf-grant-establish-new-engineering-research-center-atp-bio"
+  },
+  {
+   "id": "FP02",
+   "program": "TIGAR Exploratory Topic (ARPA-H-SOL-26-144)",
+   "agency": "ARPA-H",
+   "focus": "Preserving complex human tissues; prioritizes non-cryogenic and temperature-flexible approaches",
+   "size": "Up to $2M per proposal; results within 18 months",
+   "status": "Intake Group 1 closed; no Group 2",
+   "relevance": "Shows the agency's interest; watch for follow-on programs",
+   "verified": "Verified",
+   "url": "https://arpa-h.gov/explore-funding/initiatives-and-sprints/tigar"
+  },
+  {
+   "id": "FP03",
+   "program": "BioStabilization Systems (BoSS)",
+   "agency": "ARPA-H",
+   "focus": "Room-temperature storage and shipping of cells",
+   "size": "Not stated here",
+   "status": "Program page live",
+   "relevance": "Adjacent biostasis goal",
+   "verified": "Verified",
+   "url": "https://arpa-h.gov/explore-funding/programs/boss"
+  },
+  {
+   "id": "FP04",
+   "program": "No Kidney Left Behind",
+   "agency": "ARPA-H (performer: 34Lives)",
+   "focus": "Recover marginal donor kidneys with hypothermic then normothermic perfusion",
+   "size": "Up to $44M over 5 years (Sept 2024)",
+   "status": "Active",
+   "relevance": "Clinical kidney baseline",
+   "verified": "Verified",
+   "url": "https://arpa-h.gov/news-and-events/arpa-h-project-seeks-transform-donor-kidney-availability-lifesaving"
+  },
+  {
+   "id": "FP05",
+   "program": "THEA (Transplantation of Human Eye Allografts)",
+   "agency": "ARPA-H",
+   "focus": "Whole-eye transplant incl. donor-eye retrieval and preservation",
+   "size": "Not stated here",
+   "status": "Active",
+   "relevance": "Wyss biostasis drugs applied to ocular tissue",
+   "verified": "Verified",
+   "url": "https://wyss.harvard.edu/news/vision-for-whole-eye-transplant"
+  },
+  {
+   "id": "FP06",
+   "program": "PRINT",
+   "agency": "ARPA-H",
+   "focus": "Bioprinting matched organs (kidney, liver, heart)",
+   "size": "Up to $176.8M over 5 years",
+   "status": "Active",
+   "relevance": "Adjacent: organ supply",
+   "verified": "Verified",
+   "url": "https://arpa-h.gov/news-and-events/arpa-h-awards-teams-set-bioprint-universally-matched-organs-demand"
+  },
+  {
+   "id": "FP07",
+   "program": "Biostasis",
+   "agency": "DARPA",
+   "focus": "Molecular interventions that pause biological processes to extend the 'golden hour'",
+   "size": "Wyss award up to $23M",
+   "status": "Program complete",
+   "relevance": "Precedent for DoD interest",
+   "verified": "Verified",
+   "url": "https://www.darpa.mil/research/programs/biostasis"
+  },
+  {
+   "id": "FP08",
+   "program": "SBIR/STTR",
+   "agency": "NIH (SEED)",
+   "focus": "Small-business R&D",
+   "size": "Phase-dependent",
+   "status": "Active",
+   "relevance": "Funded Sylvatica Biotech",
+   "verified": "Verified",
+   "url": "https://seed.nih.gov/portfolio/stories/sylvatica"
+  },
+  {
+   "id": "FP09",
+   "program": "Discovery Grants",
+   "agency": "NSERC (Canada)",
+   "focus": "Investigator research",
+   "size": "e.g., $300K to R. Ben (2017–2023)",
+   "status": "Active",
+   "relevance": "Canadian collaborators",
+   "verified": "Verified",
+   "url": "https://search.open.canada.ca/grants/record/nserc-crsng%2CGC-2017-Q1-03172%2Ccurrent"
+  },
+  {
+   "id": "FP10",
+   "program": "DoD organ/tissue preservation (e.g., CDMRP)",
+   "agency": "US Dept. of Defense",
+   "focus": "Not researched in this pass",
+   "size": "—",
+   "status": "—",
+   "relevance": "Named in your spec",
+   "verified": "Unverified",
+   "url": ""
+  },
+  {
+   "id": "FP11",
+   "program": "Society for Cryobiology",
+   "agency": "Professional society",
+   "focus": "Meetings, journal Cryobiology, fellows",
+   "size": "—",
+   "status": "Active",
+   "relevance": "Network for reviewers and collaborators",
+   "verified": "Partly verified",
+   "url": "https://sc.memberclicks.net/kenneth-storey"
+  },
+  {
+   "id": "FP12",
+   "program": "Private capital in organ cryopreservation",
+   "agency": "Until Labs (company)",
+   "focus": "Organ cryopreservation and reversible biostasis",
+   "size": "$58M Series A led by Founders Fund (company release, 22 Sep 2025)",
+   "status": "Active company",
+   "relevance": "Signals investor appetite; a potential partner or acquirer, not a grant",
+   "verified": "Company press release only",
+   "url": "https://www.globenewswire.com/"
+  },
+  {
+   "id": "FP13",
+   "program": "ISS National Laboratory / NASA Space Biology",
+   "agency": "NASA and CASIS",
+   "focus": "Spaceflight research payloads",
+   "size": "Varies by solicitation",
+   "status": "Check current solicitations",
+   "relevance": "Route for the first freeze-tolerant tissue flight (ST10, C47)",
+   "verified": "Not verified this pass",
+   "url": "https://www.issnationallab.org/"
+  }
+ ]
+}

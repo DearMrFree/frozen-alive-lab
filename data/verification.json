@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "The verification log. Every pass that checks the corpus against primary sources or live databases is recorded here, with what was checked, how, and what changed. Claim-level changes are read from the history field in claims.json, so this log and the ledger cannot drift apart."
+ },
+ "items": [
+  {
+   "id": "A01",
+   "date": "2026-11-28",
+   "title": "Independent verification of the evidence ledger",
+   "who": "An independent research agent with no access to the book's drafts, followed by live database queries run by Claude in the editors' browser, cross-checked against the Claude Science session of 29 Nov 2026 (UTC).",
+   "scope": "All 50 claims then in the ledger, the funding landscape, the database inventory and new literature from 2024 to November 2026.",
+   "method": "Each claim was graded independently against primary sources and compared with the ledger. Where the two disagreed, the live query or the primary text decided. Disagreements are kept visible: where the independent pass was wrong (the genome assembly), the log says so.",
+   "outcome": "Ten claims reworded to what their primary sources say (C03, C04, C05, C11, C14, C18, C21, C24, C42, C49); fourteen regraded, ten of them downwards or to a narrower claim; ten added (C51–C60); details or sources updated on ten more; eight corrections published (E39–E46); thirteen studies added to the bibliography; ten active NIH awards and the ATP-Bio record confirmed by live query.",
+   "checks": [
+    {
+     "resource": "NCBI Datasets v2",
+     "query": "genome/taxon/45438/dataset_report",
+     "result": "1 assembly: GCA_028564925.1 (aRanSyl1.merge), chromosome level, 5,150,352,190 bp, scaffold N50 611,110,003, G10K, released 2023-02-09, PRJNA910823, no annotation",
+     "bears_on": [
+      "C35",
+      "D01"
+     ],
+     "note": "The independent pass could not reach this endpoint and wrongly reported no assembly; Claude Science and this query agree."
+    },
+    {
+     "resource": "NSF Award API",
+     "query": "10 keyword searches ('wood frog', 'Rana sylvatica', 'Lithobates sylvaticus', 'freeze tolerance', 'freeze tolerant', 'organ preservation', 'cryopreservation organ', 'biopreservation', 'supercooling organ', 'hibernation torpor'), awards ending after 2026-11-28; plus awards 1941543, 2314625, 1022788 by ID",
+     "result": "No active award names the wood frog or freeze tolerance. ATP-Bio 1941543: $41,861,056 obligated, 2020-09-01 to 2030-08-31. Costanzo 1022788 ended 2015-08-31 ($368,458).",
+     "bears_on": [
+      "C48",
+      "C57",
+      "F01"
+     ]
+    },
+    {
+     "resource": "NIH RePORTER v2",
+     "query": "8 advanced text searches over titles, terms and abstracts, active projects ending after 2026-11-28",
+     "result": "Zero for 'wood frog', 'Rana sylvatica', 'Lithobates sylvaticus', 'freeze tolerance', 'freeze-tolerant'. Ten unique active awards on organ banking, vitrification, nanowarming, supercooling and isochoric preservation (F23–F32).",
+     "bears_on": [
+      "C48",
+      "C57"
+     ]
+    },
+    {
+     "resource": "GBIF",
+     "query": "species/match Lithobates sylvaticus; occurrence/search taxonKey 2427072",
+     "result": "Key 2427072 (accepted). 107,851 occurrences: 59,186 human observations, 46,907 preserved specimens.",
+     "bears_on": [
+      "C50",
+      "D10"
+     ]
+    },
+    {
+     "resource": "iNaturalist",
+     "query": "taxa?q=Lithobates sylvaticus; observations and observers for taxon 66012",
+     "result": "76,614 observations by 29,789 observers; 70,695 research grade.",
+     "bears_on": [
+      "C50",
+      "D11"
+     ]
+    },
+    {
+     "resource": "UniProt, NCBI E-utilities, AlphaFold DB (via Claude Science)",
+     "query": "taxonomy 45438; fr10, li16, fr47; SRA and BioProject counts; AlphaFold predictions",
+     "result": "fr10 Q91335/U44831; li16 Q9DG71/AF175980; fr47 Q8JGN4/AY100690. 201 UniProt entries; 818 SRA runs in 17 BioProjects. pLDDT Fr10 52.3, Li16 77.6, Fr47 50.5.",
+     "bears_on": [
+      "C31",
+      "C52",
+      "C54",
+      "D06",
+      "D07",
+      "D08",
+      "D09"
+     ]
+    }
+   ],
+   "not_done": [
+    "Primary texts of Storey & Storey 1986, Costanzo & Lee 2008, Biggar 2013, Le Tri 2019 and King 1993 were seen only as abstracts or snippets by the independent pass.",
+    "No transplant-registry source yet for donor-heart cold-storage limits (C59).",
+    "DARPA, ARPA-H, NASA, NSERC, CIHR, ERC, ESA and UKRI funding was not re-queried live.",
+    "The DOI for Barratt et al. 1998 (P63) is still missing."
+   ]
+  }
+ ]
+}

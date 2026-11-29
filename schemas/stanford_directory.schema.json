@@ -1,0 +1,49 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/stanford_directory.schema.json",
+ "title": "stanford_directory",
+ "description": "Proposed Stanford collaborators from the founders' V2 compendium. Use each person's official Stanford profile for contact.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "alignment",
+     "id",
+     "name",
+     "role",
+     "verified",
+     "wave"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": "string"
+     },
+     "alignment": {
+      "type": "string"
+     },
+     "wave": {
+      "type": "integer"
+     },
+     "verified": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

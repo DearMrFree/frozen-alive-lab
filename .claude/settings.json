@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest:*)",
+      "Bash(python3 -m pytest:*)",
+      "Bash(python scripts/build.py:*)",
+      "Bash(python3 scripts/build.py:*)",
+      "Bash(python scripts/make_claims.py:*)",
+      "Bash(python scripts/make_studies.py:*)",
+      "Bash(python scripts/make_schemas.py:*)",
+      "Bash(python scripts/import_engine_runs.py:*)",
+      "Bash(python scripts/check_pages.py:*)",
+      "Bash(python scripts/build_pdf.py:*)",
+      "Bash(python scripts/build_brief.py:*)",
+      "Bash(python scripts/radar.py --dry-run:*)",
+      "Bash(python scripts/live_checks.py --dry-run:*)",
+      "Bash(make test:*)",
+      "Bash(make build:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(git push --force:*)"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/verification.schema.json",
+ "title": "verification",
+ "description": "Every verification pass over the ledger.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "checks",
+     "date",
+     "id",
+     "method",
+     "not_done",
+     "outcome",
+     "scope",
+     "title",
+     "who"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "A01 onwards."
+     },
+     "date": {
+      "type": "string",
+      "description": "Date of the pass."
+     },
+     "title": {
+      "type": "string",
+      "description": "Title."
+     },
+     "who": {
+      "type": "string",
+      "description": "Who or what checked."
+     },
+     "scope": {
+      "type": "string",
+      "description": "What was in scope."
+     },
+     "method": {
+      "type": "string",
+      "description": "How."
+     },
+     "outcome": {
+      "type": "string",
+      "description": "What changed."
+     },
+     "checks": {
+      "type": "array",
+      "description": "Live queries: resource, query, result, the ids each bears on."
+     },
+     "not_done": {
+      "type": "array",
+      "description": "What the pass could not do."
+     }
+    }
+   }
+  }
+ }
+}

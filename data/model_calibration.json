@@ -1,0 +1,52 @@
+{
+ "frog": {
+  "fitted": {
+   "k_gly_h": 0.10345371773617595,
+   "tau_sig_h": 14.059132431797504,
+   "k_lb_h": 19.499999182469423,
+   "k_heart_h": 0.5177346189407315,
+   "k_kidney_h": 0.15361937646457405,
+   "k_periphery_h": 0.04621357460733453,
+   "i_stop": 0.6699999993487618
+  },
+  "targets": {
+   "peak_glucose_24h": {
+    "blood": 257.0,
+    "liver": 188.0,
+    "heart": 140.0,
+    "kidney": 74.0,
+    "periphery": 28.0
+   },
+   "liver_half_time_h": 5.0
+  },
+  "achieved": {
+   "glucose_24h": {
+    "blood": 248.641646226851,
+    "liver": 197.10303492040387,
+    "heart": 140.05634686446427,
+    "kidney": 74.06668307629009,
+    "periphery": 28.259860669326883
+   },
+   "liver_fraction_at_5h": 0.5018676960324803
+  },
+  "residual_rms_log": 0.02404237914651423,
+  "checks": {
+   "max_ice_fraction_at_-2.5C": 0.67683249095909,
+   "hours_to_90pct_of_max_ice": 12.25,
+   "glycogen_used_umol_per_g": 761.4614934283763,
+   "freeze_thaw_vs_linear_ratio": {
+    "liver": 0.20840132299799866,
+    "heart": 0.5011401095311421,
+    "periphery": 2.2562651498752313,
+    "blood": 0.3286872718804177,
+    "kidney": 0.9210125081347181
+   },
+   "larson_2016_reported_ratio": {
+    "periphery (leg muscle)": 5.7,
+    "heart": 5.4,
+    "liver": 2.7
+   }
+  },
+  "note": "Fitted to V09/V10 at 24 h of freezing at -2.5 C. Masses, water contents, i_stop, f_freezable and clearance are documented assumptions (Ch. 15)."
+ }
+}

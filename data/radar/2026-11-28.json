@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-28",
+ "since": "2026-10-14",
+ "queries": [
+  "\"Rana sylvatica\" OR \"Lithobates sylvaticus\"",
+  "\"freeze tolerance\" AND (frog OR amphibian OR vertebrate)",
+  "\"ice recrystallization inhibition\" OR \"antifreeze protein\" AND cryopreservation",
+  "\"organ preservation\" AND (supercooling OR \"partial freezing\" OR vitrification)",
+  "biostasis OR \"synthetic torpor\" OR \"induced hibernation\"",
+  "(hibernation OR torpor OR cryopreservation) AND (spaceflight OR microgravity)"
+ ],
+ "scanned": 0,
+ "kept": 0,
+ "errors": [
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "europepmc: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "openalex: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ ],
+ "findings": [],
+ "note": "Candidates only. Nothing here has been read, verified or accepted into the corpus. A human decides what, if anything, changes."
+}

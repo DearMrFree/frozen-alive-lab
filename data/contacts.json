@@ -1,0 +1,393 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Professional contact routes taken only from official institutional pages or corresponding-author lines. Rendered lightly obfuscated on the public site. Verify before outreach; people move."
+ },
+ "items": [
+  {
+   "id": "L01",
+   "lead": "Kenneth B. Storey (deceased); Janet M. Storey",
+   "title_unit": "Institute of Biochemistry",
+   "institution": "Carleton University, Ottawa",
+   "email": "biochem@carleton.ca (institute office)",
+   "phone": "613-520-2478",
+   "status": "K.B. Storey died 5 July 2025",
+   "contact_source": "Carleton Institute of Biochemistry; Storey Lab memorial page (2025)",
+   "notes": "Ask the institute to forward messages to Janet Storey; no successor steward of the lab archive identified."
+  },
+  {
+   "id": "L02",
+   "lead": "Kyle K. Biggar",
+   "title_unit": "Associate Professor, Institute of Biochemistry / Biology",
+   "institution": "Carleton University",
+   "email": "kyle.biggar@carleton.ca",
+   "phone": "613-520-2600 x4487",
+   "status": "Active",
+   "contact_source": "Carleton profile; J Biochem 2023 corresponding line",
+   "notes": "Use the dotted form."
+  },
+  {
+   "id": "L03",
+   "lead": "Jon P. Costanzo; Richard E. Lee Jr.",
+   "title_unit": "Dept. of Biology",
+   "institution": "Miami University (Ohio)",
+   "email": "costanjp@miamioh.edu (Costanzo; from 2013 paper only); Lee not publicly listed",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "J Exp Biol 2013 corresponding line",
+   "notes": "Confirm both in the Miami University directory before writing."
+  },
+  {
+   "id": "L04",
+   "lead": "Brian M. Barnes; Don J. Larson",
+   "title_unit": "Institute of Arctic Biology",
+   "institution": "University of Alaska Fairbanks",
+   "email": "Not publicly listed",
+   "phone": "",
+   "status": "Barnes retired 2024; Larson position not found",
+   "contact_source": "—",
+   "notes": "Active UAF lead for hibernation work: Kelly Drew (L28)."
+  },
+  {
+   "id": "L05",
+   "lead": "John G. Duman",
+   "title_unit": "Biological Sciences",
+   "institution": "University of Notre Dame",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Not confirmed (possibly emeritus)",
+   "contact_source": "—",
+   "notes": "Route via the department office."
+  },
+  {
+   "id": "L06",
+   "lead": "Jack R. Layne Jr.",
+   "title_unit": "Faculty Emeritus",
+   "institution": "Slippery Rock University",
+   "email": "Not publicly listed on an official page",
+   "phone": "",
+   "status": "Emeritus",
+   "contact_source": "SRU catalog, emeriti list (current)",
+   "notes": "Route via SRU Biology."
+  },
+  {
+   "id": "L07",
+   "lead": "Barbara A. Katzenback",
+   "title_unit": "Associate Professor, Dept. of Biology",
+   "institution": "University of Waterloo",
+   "email": "barb.katzenback@uwaterloo.ca",
+   "phone": "519-888-4567 x30192",
+   "status": "Active",
+   "contact_source": "Waterloo profile; Dev Comp Immunol 2023 corresponding line",
+   "notes": ""
+  },
+  {
+   "id": "L08",
+   "lead": "Daniil I. Berman; Nina A. Bulakhova",
+   "title_unit": "",
+   "institution": "Institute of Biological Problems of the North, FEB RAS",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": "Use the institute's official site."
+  },
+  {
+   "id": "L09",
+   "lead": "Maxim V. Berezovski",
+   "title_unit": "Professor, Chemistry & Biomolecular Sciences",
+   "institution": "University of Ottawa",
+   "email": "Maxim.Berezovski@uOttawa.ca",
+   "phone": "613-562-5800 x1898",
+   "status": "Active",
+   "contact_source": "uOttawa directory; 2024 corresponding line",
+   "notes": ""
+  },
+  {
+   "id": "L10",
+   "lead": "Robert N. Ben",
+   "title_unit": "Professor, Chemistry & Biomolecular Sciences",
+   "institution": "University of Ottawa",
+   "email": "rben@uOttawa.ca",
+   "phone": "613-562-5800 x6321",
+   "status": "Active",
+   "contact_source": "uOttawa profile",
+   "notes": "Also PanTHERA (C04)."
+  },
+  {
+   "id": "L11",
+   "lead": "Jason P. Acker",
+   "title_unit": "Professor, Lab Medicine & Pathology; Senior Research Scientist, Canadian Blood Services",
+   "institution": "University of Alberta / Canadian Blood Services",
+   "email": "jacker@ualberta.ca; jason.acker@blood.ca",
+   "phone": "780-702-8629 (lab)",
+   "status": "Active",
+   "contact_source": "UAlberta directory; eJHaem 2025 corresponding line",
+   "notes": "Also PanTHERA (C04)."
+  },
+  {
+   "id": "L12",
+   "lead": "Matthew I. Gibson",
+   "title_unit": "Professor & Chair of Sustainable Biomaterials",
+   "institution": "University of Manchester (moved from Warwick, 2023)",
+   "email": "matt.gibson@manchester.ac.uk",
+   "phone": "",
+   "status": "Active — moved",
+   "contact_source": "Manchester Research Explorer; ACS Polymers Au Dec 2025",
+   "notes": "Labs tab still shows Warwick."
+  },
+  {
+   "id": "L13",
+   "lead": "Brent J. Sinclair",
+   "title_unit": "Sarkaria Professor of Insect Physiology & Toxicology, Entomology",
+   "institution": "Cornell University (moved from Western, Sept 2024)",
+   "email": "bjs299@cornell.edu",
+   "phone": "",
+   "status": "Active — moved",
+   "contact_source": "Cornell CALS profile",
+   "notes": "Labs tab still shows Western."
+  },
+  {
+   "id": "L14",
+   "lead": "William D. Schmid",
+   "title_unit": "Historical",
+   "institution": "University of Minnesota",
+   "email": "Not applicable",
+   "phone": "",
+   "status": "Historical",
+   "contact_source": "—",
+   "notes": ""
+  },
+  {
+   "id": "L15",
+   "lead": "Eiji Kotani",
+   "title_unit": "",
+   "institution": "Kyoto Institute of Technology",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": "Use the KIT researcher directory."
+  },
+  {
+   "id": "L16",
+   "lead": "Boris Rubinsky",
+   "title_unit": "Professor of the Graduate School",
+   "institution": "UC Berkeley",
+   "email": "rubinsky@berkeley.edu",
+   "phone": "",
+   "status": "Active (co-PI, NSF 2234490)",
+   "contact_source": "NSF award record 2234490",
+   "notes": ""
+  },
+  {
+   "id": "L17",
+   "lead": "Matthew J. Powell-Palm",
+   "title_unit": "Assistant Professor, Mechanical Engineering",
+   "institution": "Texas A&M University",
+   "email": "powellpalm@tamu.edu",
+   "phone": "979-458-6745",
+   "status": "Active (DARPA YFA 2025)",
+   "contact_source": "TAMU profile; 2026 corresponding line",
+   "notes": "Lab site: publicthermo.com"
+  },
+  {
+   "id": "L18",
+   "lead": "Gabriel Năstase; Florin Botea; Irinel Popescu",
+   "title_unit": "Năstase: Professor, Building Services, Civil Engineering",
+   "institution": "Transilvania University of Brașov",
+   "email": "gabrielnastase@unitbv.ro (Năstase); others not verified",
+   "phone": "+40 268 474017",
+   "status": "Năstase active",
+   "contact_source": "unitbv.ro staff page; Front Bioeng Biotechnol 2024",
+   "notes": ""
+  },
+  {
+   "id": "L19",
+   "lead": "Shannon N. Tessier",
+   "title_unit": "Associate Professor & Director of Surgical Research",
+   "institution": "MGH CEMS / Harvard Medical School",
+   "email": "sntessier@mgh.harvard.edu",
+   "phone": "617-952-9192",
+   "status": "Active",
+   "contact_source": "PMC corresponding lines 2023–2025",
+   "notes": "Discloses Sylvatica advisory role."
+  },
+  {
+   "id": "L20",
+   "lead": "Korkut Uygun; Mehmet Toner; Heidi Yeh; Alban Longchamp",
+   "title_unit": "Uygun: Professor of Surgery, HMS; Toner: ATP-Bio Deputy Director",
+   "institution": "MGH CEMS / HMS; Longchamp now CHUV/UNIL Lausanne",
+   "email": "kuygun@mgh.harvard.edu; mtoner@mgh.harvard.edu; Alban.Longchamp@unil.ch; Yeh not verified",
+   "phone": "Uygun 617-726-3474",
+   "status": "Active; Longchamp moved",
+   "contact_source": "MGH CEMS page; PMC12366841 (2025); UNIL profile",
+   "notes": "Uygun and Toner disclose Sylvatica advisory roles."
+  },
+  {
+   "id": "L21",
+   "lead": "Alexandre G. Lellouch; Irina Filz von Reiterdank",
+   "title_unit": "Associate Professor of Surgery; Director, VCA Lab",
+   "institution": "Cedars-Sinai (moved from MGH)",
+   "email": "Alexandre.Lellouch@cshs.org; Filz von Reiterdank not verified",
+   "phone": "",
+   "status": "Active — moved",
+   "contact_source": "Transplant Int 2025; PMC13563230 (2026)",
+   "notes": "Labs tab still shows MGH."
+  },
+  {
+   "id": "L22",
+   "lead": "John C. Bischof",
+   "title_unit": "Director, ATP-Bio; Mechanical Engineering",
+   "institution": "University of Minnesota",
+   "email": "bischof@umn.edu",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "Nat Commun 2025 corresponding line",
+   "notes": "Co-author with Storey of the 1998 wood frog liver biophysics paper (V01–V06)."
+  },
+  {
+   "id": "L23",
+   "lead": "Erik B. Finger",
+   "title_unit": "Dept. of Surgery",
+   "institution": "University of Minnesota",
+   "email": "efinger@umn.edu",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "Nat Commun 2025 corresponding line",
+   "notes": ""
+  },
+  {
+   "id": "L24",
+   "lead": "NSF ATP-Bio ERC",
+   "title_unit": "Director J. Bischof; Deputy Director M. Toner",
+   "institution": "UMN (lead) / MGH (co-lead)",
+   "email": "atp-bio@umn.edu",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "atp-bio.org/contact",
+   "notes": "420 Delaware St SE, Minneapolis MN 55455"
+  },
+  {
+   "id": "L25",
+   "lead": "Xiao-Kang Li",
+   "title_unit": "",
+   "institution": "National Research Institute for Child Health and Development, Tokyo",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": ""
+  },
+  {
+   "id": "L26",
+   "lead": "Donald E. Ingber; Richard Novak",
+   "title_unit": "",
+   "institution": "Wyss Institute, Harvard",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": "Use the Wyss contact office."
+  },
+  {
+   "id": "L27",
+   "lead": "Sarah A. Hosgood; Michael L. Nicholson",
+   "title_unit": "Dept. of Surgery",
+   "institution": "University of Cambridge",
+   "email": "sh744@cam.ac.uk (Hosgood); Nicholson not verified",
+   "phone": "",
+   "status": "Hosgood active",
+   "contact_source": "Cambridge page 2023",
+   "notes": ""
+  },
+  {
+   "id": "L28",
+   "lead": "Kelly L. Drew",
+   "title_unit": "Professor; Director, TRiM",
+   "institution": "University of Alaska Fairbanks",
+   "email": "kdrew@alaska.edu",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "UAF news release (2020)",
+   "notes": "New to corpus."
+  },
+  {
+   "id": "L29",
+   "lead": "Tammy T. Chang",
+   "title_unit": "Dept. of Surgery",
+   "institution": "UC San Francisco",
+   "email": "tammy.chang@ucsf.edu",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "Bioengineering 2023 author line",
+   "notes": "New to corpus."
+  },
+  {
+   "id": "L30–L33",
+   "lead": "R. Sandlin; Z. Shu; K. Meister; J. Hua",
+   "title_unit": "",
+   "institution": "MGH; UW Tacoma; Boise State; UW–Madison",
+   "email": "Not verified",
+   "phone": "",
+   "status": "Active (NSF awards)",
+   "contact_source": "NSF Award API",
+   "notes": "New to corpus; find addresses on department pages."
+  },
+  {
+   "id": "C01",
+   "lead": "Sylvatica Biotech — Michael J. Taylor; Sebastian Giwa",
+   "title_unit": "Taylor: Co-founder & Chief Science Officer",
+   "institution": "North Charleston, SC",
+   "email": "Mike@SylvaticaBio.com; sebastian@sylvaticabio.com",
+   "phone": "Taylor 843-513-7767",
+   "status": "Active; Giwa listed with 'Maximize Bio' in 2026",
+   "contact_source": "SBIR.gov award records (2021)",
+   "notes": "Contacts from 2021 federal records."
+  },
+  {
+   "id": "C02",
+   "lead": "Until Labs — Laura Deming; Hunter Davis",
+   "title_unit": "Co-founders",
+   "institution": "San Francisco",
+   "email": "Not publicly listed",
+   "phone": "",
+   "status": "Active",
+   "contact_source": "untillabs.com",
+   "notes": ""
+  },
+  {
+   "id": "C03",
+   "lead": "BioChoric Inc.",
+   "title_unit": "",
+   "institution": "Bozeman, MT",
+   "email": "Not publicly listed",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": "Contact via Powell-Palm."
+  },
+  {
+   "id": "C04",
+   "lead": "PanTHERA CryoSolutions",
+   "title_unit": "",
+   "institution": "Canada",
+   "email": "Not publicly listed",
+   "phone": "",
+   "status": "Not confirmed",
+   "contact_source": "—",
+   "notes": "Use Ben (L10) or Acker (L11)."
+  },
+  {
+   "id": "C05",
+   "lead": "21st Century Medicine — Gregory M. Fahy",
+   "title_unit": "",
+   "institution": "California",
+   "email": "Not publicly listed",
+   "phone": "",
+   "status": "Fahy active (2026 panel)",
+   "contact_source": "—",
+   "notes": ""
+  }
+ ]
+}

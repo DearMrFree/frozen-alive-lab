@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Corrections to earlier materials (workbench, outline, bibliography, spec, V2 compendium)."
+ },
+ "items": [
+  {
+   "n": 1,
+   "where": "Workbench Ch. 1, quiz; outline Ch. 1; spec Part 2",
+   "says": "Interior Alaska frogs endure up to 193 consecutive days at temperatures reaching −18.18 °C",
+   "source_says": "193 ± 11 days is the mean (range 175–218). Mean minimum −14.6 ± 2.8 °C; the coldest frog saw −18.1 °C.",
+   "source": "Larson et al. 2014 (P19)",
+   "severity": "Medium",
+   "fix": "Say 'an average of 193 days, with minima as low as −18 °C' and cite Larson 2014.",
+   "id": "E01"
+  },
+  {
+   "n": 2,
+   "where": "Bibliography Ch. 1; workbench Ch. 1 citations",
+   "says": "−18 °C limit attributed to Costanzo et al. 2013",
+   "source_says": "Costanzo 2013 reports laboratory survival to −16 °C. The −18 °C figure is a field minimum from Larson 2014.",
+   "source": "P18, P19",
+   "severity": "Medium",
+   "fix": "Cite each figure to its own paper.",
+   "id": "E02"
+  },
+  {
+   "n": 3,
+   "where": "Workbench glossary (fr10), Ch. 8, IRI Cocktail Lab text and code comment",
+   "says": "30 µM Fr10 cuts ice grain size 40% (Biggar et al., 2013)",
+   "source_says": "The 30 µM / 40% result is from Le Tri et al. 2019 (J Therm Biol). Biggar 2013 is the BmN cell study.",
+   "source": "P32",
+   "severity": "High",
+   "fix": "Change the citation to Le Tri et al. 2019; add it to the bibliography.",
+   "id": "E03"
+  },
+  {
+   "n": 4,
+   "where": "Workbench Ch. 8",
+   "says": "Li16 is a 16 kDa protein",
+   "source_says": "li16 encodes a protein of 115 amino acids.",
+   "source": "P09",
+   "severity": "Low",
+   "fix": "Drop '16 kDa' or replace with '115 amino acids'.",
+   "id": "E04"
+  },
+  {
+   "n": 5,
+   "where": "Workbench Ch. 8, glossary; spec Part 2",
+   "says": "Fr47 is a 'ubiquitous sympathetic-profile protein'",
+   "source_says": "fr47 rises with freezing in six tissues (heart, lung, liver, muscle, kidney, testes) and with anoxia and dehydration; predicted membrane-associated, possible GRB2 binding. No source uses 'sympathetic profile'.",
+   "source": "P23",
+   "severity": "Medium",
+   "fix": "Use the Sullivan 2015 description.",
+   "id": "E05"
+  },
+  {
+   "n": 6,
+   "where": "Spec bibliography; workbench MASTER_BIB",
+   "says": "Tessier 2022 '13:31490'; Han 2023 '14:38824'; Ozgur 2024 '14:76674' (spec) or '14, 25660' (workbench)",
+   "source_says": "Article numbers are 13:4008, 14:3407 and 14:25260. The other numbers are fragments of the DOIs.",
+   "source": "P43, P44, P53",
+   "severity": "Medium",
+   "fix": "Correct the article numbers.",
+   "id": "E06"
+  },
+  {
+   "n": 7,
+   "where": "Workbench MASTER_BIB code",
+   "says": "'.slice(0, 30)' keeps the first 30 of 32 entries",
+   "source_says": "The slice silently drops Ozgur 2024 and Filz von Reiterdank 2024 — the 10-day partial-freezing paper central to Ch. 12 — from the list and the .bib export.",
+   "source": "Workbench source, line 1272",
+   "severity": "High",
+   "fix": "Remove the slice and the '30 papers' labels, or count entries dynamically.",
+   "id": "E07"
+  },
+  {
+   "n": 8,
+   "where": "Workbench MASTER_BIB (Ozgur 2024)",
+   "says": "Author list reads 'Pendexter, C.,ier, S. N.'",
+   "source_says": "Garbled text; authors include Pendexter C., Filz von Reiterdank I., Kharga A., Yeh H., Toner M., Longchamp A., Tessier S. N., Uygun K.",
+   "source": "P53",
+   "severity": "Low",
+   "fix": "Fix the author string.",
+   "id": "E08"
+  },
+  {
+   "n": 9,
+   "where": "Workbench and spec",
+   "says": "Que et al. 2019",
+   "source_says": "Published 2020, Transplantation 104(9):1879–1889 (a 2019 meeting abstract preceded it).",
+   "source": "P37",
+   "severity": "Low",
+   "fix": "Use 2020.",
+   "id": "E09"
+  },
+  {
+   "n": 10,
+   "where": "Workbench Ch. 12; Benchmarker 'pf5'; Ch. 12 bibliography text",
+   "says": "Tessier 2022 cocktail built on glycerol",
+   "source_says": "Tessier 2022 found propylene glycol outperformed glycerol.",
+   "source": "P43",
+   "severity": "Medium",
+   "fix": "Name propylene glycol as the permeating CPA.",
+   "id": "E10"
+  },
+  {
+   "n": 11,
+   "where": "Workbench Ch. 12, quiz, Benchmarker 'pf10'",
+   "says": "10-day viable storage at −15 °C; edema 51.4%→10.3%",
+   "source_says": "The 51.4%→10.3% drop compares 5-day livers. 10-day livers were judged by a 2-h simulated transplant (n = 3), not a real transplant. BSA was also raised (1%→7.5%).",
+   "source": "P53",
+   "severity": "Medium",
+   "fix": "Say 'simulated transplant' and attach the edema numbers to the 5-day comparison.",
+   "id": "E11"
+  },
+  {
+   "n": 12,
+   "where": "Workbench Benchmarker 'supercool'",
+   "says": "−6 to −8 °C, 27 h–4 days, edema +8.5%, ATP 88%",
+   "source_says": "Human livers were held at −4 °C (de Vries 2019); rat livers at −6 °C (Berendsen 2014); mouse hearts at −8 °C (Que 2020). Edema and ATP values shown are not from these papers.",
+   "source": "P21, P35, P37",
+   "severity": "Medium",
+   "fix": "Show each study separately with its own numbers.",
+   "id": "E12"
+  },
+  {
+   "n": 13,
+   "where": "Workbench Benchmarker (all modalities)",
+   "says": "Vascular resistance '0.42 R.U.', 'ATP recovery 84%', viability curves",
+   "source_says": "These values do not appear in the cited papers; they are placeholders presented as data.",
+   "source": "P43–P46, P53",
+   "severity": "High",
+   "fix": "Label as illustrative, or replace with values copied from each paper's figures with page references.",
+   "id": "E13"
+  },
+  {
+   "n": 14,
+   "where": "Workbench ODE simulator (whole engine)",
+   "says": "Coupled ODE model with 'Viability %' output",
+   "source_says": "Constants (freeze rate, damage coefficients, shield terms) are hand-set, not fitted to data. Outputs cannot be reported as experimental results.",
+   "source": "Workbench source, solveCoupledCryoOde",
+   "severity": "High",
+   "fix": "Calibrate against published time courses (e.g., Storey 1986 glucose kinetics, Larson 2016) before any figure goes in the book.",
+   "id": "E14"
+  },
+  {
+   "n": 15,
+   "where": "Workbench Ch. 4; spec Part 2",
+   "says": "Max ice in ~24 h; t½ 6.5 h; ~2%/h linear",
+   "source_says": "Not confirmed here. Storey 2021 says extracellular ice often takes 15–20 h to reach maximum.",
+   "source": "P38 (P07 not re-checked)",
+   "severity": "Medium",
+   "fix": "Check Rubinsky 1994 / Layne & Lee before keeping exact kinetics.",
+   "id": "E15"
+  },
+  {
+   "n": 16,
+   "where": "Workbench Ch. 5, ODE heart-rate trace",
+   "says": "Heart rate doubles at ice nucleation",
+   "source_says": "No source found this session. Layne's work shows the heart keeps beating early in freezing and is the first function to return on thaw.",
+   "source": "P08",
+   "severity": "Medium",
+   "fix": "Treat as unverified until a primary source is found.",
+   "id": "E16"
+  },
+  {
+   "n": 17,
+   "where": "Workbench Ch. 9, organ matrix",
+   "says": "Brain catalase upregulated 3.01×",
+   "source_says": "No source found this session.",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Find the source or remove the number.",
+   "id": "E17"
+  },
+  {
+   "n": 18,
+   "where": "Workbench Ch. 3",
+   "says": "Liver swells to 10–15% of body mass with 150–180 mg/g glycogen; feeding stops late August",
+   "source_says": "Not confirmed this session.",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Check against Costanzo 2013/2015 tables.",
+   "id": "E18"
+  },
+  {
+   "n": 19,
+   "where": "Workbench Ch. 11",
+   "says": "Gray treefrog to −7 °C with ~42% ice; hatchling painted turtles ~−4 °C, ~50% ice",
+   "source_says": "Not confirmed this session; hatchling painted-turtle freeze tolerance is debated in the literature.",
+   "source": "—",
+   "severity": "Low",
+   "fix": "Check primary sources; present the turtle debate.",
+   "id": "E19"
+  },
+  {
+   "n": 20,
+   "where": "Outline Ch. 1 and Ch. 11 framing",
+   "says": "The Alaska wood frog as the extreme of amphibian freeze tolerance",
+   "source_says": "The Siberian salamander survives 45 days at −35 °C and short exposures to −50/−55 °C; moor frogs to −16 °C.",
+   "source": "P40; Berman lab (L08)",
+   "severity": "Medium",
+   "fix": "Frame the wood frog as the best-studied freeze-tolerant vertebrate, not the most extreme.",
+   "id": "E20"
+  },
+  {
+   "n": 21,
+   "where": "Bibliography 'Core Research Groups' table",
+   "says": "Kenneth B. Storey listed as an active lead investigator",
+   "source_says": "Ken Storey died on 5 July 2025.",
+   "source": "L01 sources",
+   "severity": "High",
+   "fix": "Update the table; consider a dedication or tribute in the book.",
+   "id": "E21"
+  },
+  {
+   "n": 22,
+   "where": "Bibliography 'Core Research Groups' table",
+   "says": "Brian M. Barnes listed as active",
+   "source_says": "Barnes retired from UAF in 2024 after 38 years.",
+   "source": "L04 source",
+   "severity": "Low",
+   "fix": "Update status.",
+   "id": "E22"
+  },
+  {
+   "n": 23,
+   "where": "Workbench Bio-DB hub; spec Part 3",
+   "says": "Genome GCA_028564925.1",
+   "source_says": "Confirmed as the wood frog assembly aRanSyl1.merge, but it is unannotated; researchers lift over Rana temporaria annotation.",
+   "source": "P56; PMC12620059",
+   "severity": "Low",
+   "fix": "Note 'unannotated' in the hub.",
+   "id": "E23"
+  },
+  {
+   "n": 24,
+   "where": "Workbench Bio-DB hub; spec Part 3",
+   "says": "GenBank AY100690 = li16; GBIF key 2427185; TaxID 45438",
+   "source_says": "Not checked: NCBI and GBIF were unreachable from this workspace.",
+   "source": "—",
+   "severity": "Low",
+   "fix": "Have the local backend confirm on first run.",
+   "id": "E24"
+  },
+  {
+   "n": 25,
+   "where": "Workbench video gallery",
+   "says": "Three YouTube IDs (Smithsonian, Nat Geo, Alberta Transplant Institute)",
+   "source_says": "Not checked.",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Open each link and confirm title, owner and embed rights.",
+   "id": "E25"
+  },
+  {
+   "n": 26,
+   "where": "Workbench AI Copilot",
+   "says": "Calls a Gemini endpoint with an empty API key",
+   "source_says": "Works only inside a host that injects the key; fails anywhere else.",
+   "source": "Workbench source, callGeminiWithBackoff",
+   "severity": "Low",
+   "fix": "Replace when the backend is built.",
+   "id": "E26"
+  },
+  {
+   "n": 27,
+   "where": "Spec Part 1",
+   "says": "'Treehub' MedTech residency: $150,000 for 3 months",
+   "source_says": "Not checked (outside this corpus).",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Confirm the program's name and terms before the proposal cites it.",
+   "id": "E27"
+  },
+  {
+   "n": 28,
+   "where": "Spec 'Master 30-Paper' list",
+   "says": "Labelled 30 papers",
+   "source_says": "The list has 29 entries.",
+   "source": "Spec",
+   "severity": "Low",
+   "fix": "Fix the count or use the Literature tab.",
+   "id": "E28"
+  },
+  {
+   "n": 29,
+   "where": "V2 compendium, pitch and Part I",
+   "says": "Fr10 'reduces ice grain size by 40% at 30 µM' presented alongside BmN results",
+   "source_says": "Correct figure, but its source is Le Tri 2019 (P32); BmN survival is Biggar 2013 (P16).",
+   "source": "P16, P32",
+   "severity": "Low",
+   "fix": "Cite each result to its own paper.",
+   "id": "E29"
+  },
+  {
+   "n": 30,
+   "where": "V2 compendium, Part III reference list",
+   "says": "Han 2023 '14, 38824'; Tessier 2022 '13, 31490'; Ozgur 2024 '14, 76674'",
+   "source_says": "Article numbers are 14:3407, 13:4008 and 14:25260 (same error as #6).",
+   "source": "P43, P44, P53",
+   "severity": "Medium",
+   "fix": "Use the Literature data file.",
+   "id": "E30"
+  },
+  {
+   "n": 31,
+   "where": "V2 compendium, Part I §4",
+   "says": "Plasma glucose climbs 40- to 60-fold; heart rate doubles",
+   "source_says": "Absolute peaks are verified (185–257 µmol/mL blood; P59, P60). Baseline, fold change and the heart-rate doubling are not verified (see #16).",
+   "source": "P59, P60",
+   "severity": "Medium",
+   "fix": "Quote absolute concentrations; drop the fold and heart-rate claims until sourced.",
+   "id": "E31"
+  },
+  {
+   "n": 32,
+   "where": "V2 compendium, Part I §4",
+   "says": "Response begins within five minutes of nucleation and is blocked by propranolol; 4.7-fold more GLUT-2 sites",
+   "source_says": "Not re-checked this session; King 1993 (P06) is the likely source for transporter density.",
+   "source": "P06",
+   "severity": "Medium",
+   "fix": "Open the primary papers before printing exact numbers.",
+   "id": "E32"
+  },
+  {
+   "n": 33,
+   "where": "V2 compendium, Part I §4",
+   "says": "Urea inhibits GLUT-2 after thaw, keeping northern frogs hyperglycaemic for at least five days",
+   "source_says": "No source located.",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Treat as unverified.",
+   "id": "E33"
+  },
+  {
+   "n": 34,
+   "where": "V2 compendium, Fr10 row",
+   "says": "Fr10 described as a 'Type IV-like antifreeze'",
+   "source_says": "Le Tri 2019 characterises ice-recrystallisation inhibition; the 'Type IV-like' label was not found in checked sources.",
+   "source": "P32",
+   "severity": "Low",
+   "fix": "Describe Fr10 by its measured IRI activity.",
+   "id": "E34"
+  },
+  {
+   "n": 35,
+   "where": "V2 compendium, Part I §5",
+   "says": "Thawing inside-out: heart in 1–2 h, motor coordination in 8–24 h, glycogen restored over days",
+   "source_says": "Heart function is the first to return (P08); the exact times are not verified.",
+   "source": "P08",
+   "severity": "Medium",
+   "fix": "Keep the order, drop the times until sourced.",
+   "id": "E35"
+  },
+  {
+   "n": 36,
+   "where": "V2 compendium, Part VII",
+   "says": "Stanford has no labs or dissertations focused on the wood frog",
+   "source_says": "Plausible but not re-searched in this corpus.",
+   "source": "—",
+   "severity": "Low",
+   "fix": "Re-run the SearchWorks query before stating it in print.",
+   "id": "E36"
+  },
+  {
+   "n": 37,
+   "where": "V2 compendium, Part VII directory",
+   "says": "Emails and phone numbers for Stanford faculty and administrative staff",
+   "source_says": "Not verified against official profiles; several are staff, not PIs.",
+   "source": "—",
+   "severity": "High",
+   "fix": "Verify on official profiles; do not publish staff contacts.",
+   "id": "E37"
+  },
+  {
+   "n": 38,
+   "where": "V2 compendium, Executive pitch",
+   "says": "'Treehub' MedTech residency, $150,000 for 3 months",
+   "source_says": "Same as #27 — not verified.",
+   "source": "—",
+   "severity": "Medium",
+   "fix": "Confirm the programme name and terms.",
+   "id": "E38"
+  },
+  {
+   "n": 39,
+   "id": "E39",
+   "where": "V2 compendium Part 2; Research OS spec Part 3; Claude Science project memory",
+   "says": "li16 is GenBank AY100690",
+   "source_says": "AY100690 is fr47 (NCBI title 'Rana sylvatica freeze tolerance-associated protein FR47 mRNA'); li16 is AF175980, UniProt Q9DG71",
+   "source": "UniProt Q8JGN4 and Q9DG71 cross-references, retrieved live by Claude Science",
+   "severity": "High",
+   "fix": "Use AF175980 for li16. Correct the Claude Science project memory row from a session inside that project."
+  },
+  {
+   "n": 40,
+   "id": "E40",
+   "where": "This book, C03 and Ch. 1",
+   "says": "The wood frog is the only North American amphibian north of the Arctic Circle",
+   "source_says": "Sources support 'frog'; no primary survey of all North American amphibians was found",
+   "source": "Independent verification, 28 Nov 2026; Costanzo et al. 2015 (P22)",
+   "severity": "Low",
+   "fix": "Say 'frog'."
+  },
+  {
+   "n": 41,
+   "id": "E41",
+   "where": "This book, C04 and earlier outline",
+   "says": "The wood frog is the most extreme freeze-tolerant vertebrate (graded contested)",
+   "source_says": "The Siberian salamander tolerates 45 days at −35 °C and survives −50 to −55 °C",
+   "source": "Berman et al. 2016 (P68); Shekhovtsov et al. 2021 (P40)",
+   "severity": "Medium",
+   "fix": "Call the wood frog the best-studied freeze-tolerant vertebrate."
+  },
+  {
+   "n": 42,
+   "id": "E42",
+   "where": "This book, C11, Ch. 2 and Ch. 8",
+   "says": "Frozen frogs show no detectable brain activity",
+   "source_says": "Stated in a Storey-lab review; no primary recording of brain activity in a frozen wood frog was found",
+   "source": "Independent verification, 28 Nov 2026",
+   "severity": "Medium",
+   "fix": "Drop the clause or attribute it to the review; the measurement is an open gap."
+  },
+  {
+   "n": 43,
+   "id": "E43",
+   "where": "This book, C49, Ch. 1, Ch. 16, colophon, README",
+   "says": "Kenneth Storey died on 5 July 2025; the leader of the Alaska field programme retired in 2024",
+   "source_says": "The year 2025 is confirmed by the Storey Lab site and the Canadian Society of Zoologists; the exact date rests on Wikipedia; the retirement was not verified",
+   "source": "Canadian Society of Zoologists, 'In memorium: Ken Storey' (25 Jul 2025)",
+   "severity": "Medium",
+   "fix": "Say 'died in 2025'. Remove the retirement claim."
+  },
+  {
+   "n": 44,
+   "id": "E44",
+   "where": "This book, federal_projects F01",
+   "says": "ATP-Bio amount and end date conflicting ($37.9M vs $51.1M; 2026 vs 2030)",
+   "source_says": "$41,861,056 obligated; 1 Sep 2020 – 31 Aug 2030",
+   "source": "NSF Award API, award 1941543, queried 28 Nov 2026",
+   "severity": "Low",
+   "fix": "Use the NSF figures."
+  },
+  {
+   "n": 45,
+   "id": "E45",
+   "where": "This book, funding chapter; earlier materials",
+   "says": "Sylvatica Biotech's federal support is in the past (SBIRs 2016–2022)",
+   "source_says": "Sylvatica Biotech holds an active NIH SBIR Phase II, 5R44DK136457 (liver supercooling), to 30 Jun 2027",
+   "source": "NIH RePORTER, queried 28 Nov 2026",
+   "severity": "Medium",
+   "fix": "List it as active (F29)."
+  },
+  {
+   "n": 46,
+   "id": "E46",
+   "where": "Claude Science simulator, validation targets (params_woodfrog.py)",
+   "says": "Validated against a 40–60-fold glucose surge, ice half-time 6.5 h, 2%/h and a −18.18 °C subarctic limit",
+   "source_says": "These targets come from the founders' compendium. The surge is about tenfold at 4 min and about 100-fold over hours (P70); the half-time and rate are unconfirmed (E15); the field minimum is −18.1 °C (P19)",
+   "source": "P70, P19, E15, E31",
+   "severity": "Medium",
+   "fix": "Recalibrate the engine to Storey & Storey 1985/1986 and Larson 2014 before quoting its numbers; until then label every result as provisional."
+  }
+ ]
+}

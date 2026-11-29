@@ -1,0 +1,23 @@
+# Core build
+markdown>=3.5
+matplotlib>=3.8
+numpy>=1.26
+scipy>=1.11
+
+# Tests
+pytest>=7
+jsonschema>=4
+
+# PDF rendering (needs Google Chrome or Chromium on PATH)
+pypdf>=4.0
+websocket-client>=1.7
+
+# Research engines (engines/claude_science) — needed to re-run the engine or use /api/engines
+pandas>=2.0
+
+# Optional: the local server and database proxy
+# fastapi>=0.110
+# uvicorn>=0.29
+
+# Optional: model-assisted assessment in scripts/propose.py
+# anthropic>=0.40

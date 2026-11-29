@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/contacts.schema.json",
+ "title": "contacts",
+ "description": "Professional contact routes taken only from official institutional pages or corresponding-author lines. Rendered lightly obfuscated on the public site. Verify before outreach; people move.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "contact_source",
+     "email",
+     "id",
+     "institution",
+     "lead",
+     "notes",
+     "phone",
+     "status",
+     "title_unit"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "lead": {
+      "type": "string"
+     },
+     "title_unit": {
+      "type": "string"
+     },
+     "institution": {
+      "type": "string"
+     },
+     "email": {
+      "type": "string"
+     },
+     "phone": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "contact_source": {
+      "type": "string"
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

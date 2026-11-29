@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "engine": "Stefan heat transfer + Kedem-Katchalsky membrane transport (engines/claude_science)",
+  "origin": "Built in Claude Science on the founders' machine, 28-29 Nov 2026; re-run in this repository on 28 Nov 2026 with identical outputs to 15 significant figures.",
+  "status": "Provisional. Validation targets come from the founders' compendium, some of which are wrong or unsourced (E46); membrane and thermal constants are literature ranges, not wood frog measurements.",
+  "note": "Model predictions under provisional parameters. 'Hours below threshold' uses an assumed shrinkage threshold of V/V0 = 0.4 and is not a survival estimate."
+ },
+ "calibration": {
+  "sphere_radius_cm": 1.471,
+  "h_surface_W_m2K": 11.9531,
+  "Tf0_C": -0.9858,
+  "ice_eq_at_hold": 0.6513,
+  "halftime_h": 6.4932,
+  "ice_at_24h": 0.645,
+  "mean_rate_0_24h_pct_per_h": 2.6874,
+  "min_cell_volume_rel": 0.5309
+ },
+ "glucose_sweep": [
+  {
+   "fold": 40.0,
+   "tf0_c": -0.9858,
+   "ice_pct": 65.1
+  },
+  {
+   "fold": 42.5,
+   "tf0_c": -1.0091,
+   "ice_pct": 64.4
+  },
+  {
+   "fold": 45.0,
+   "tf0_c": -1.0323,
+   "ice_pct": 63.6
+  },
+  {
+   "fold": 47.5,
+   "tf0_c": -1.0555,
+   "ice_pct": 62.9
+  },
+  {
+   "fold": 50.0,
+   "tf0_c": -1.0788,
+   "ice_pct": 62.1
+  },
+  {
+   "fold": 52.5,
+   "tf0_c": -1.1021,
+   "ice_pct": 61.4
+  },
+  {
+   "fold": 55.0,
+   "tf0_c": -1.1253,
+   "ice_pct": 60.6
+  },
+  {
+   "fold": 57.5,
+   "tf0_c": -1.1485,
+   "ice_pct": 59.9
+  },
+  {
+   "fold": 60.0,
+   "tf0_c": -1.1718,
+   "ice_pct": 59.1
+  }
+ ],
+ "items": [
+  {
+   "id": "A1",
+   "label": "Supercooled -6 C (SZNF)",
+   "geometry": "slab",
+   "half_thickness_mm": 0.15,
+   "hold_c": -6.0,
+   "nucleation": false,
+   "tf0_c": -0.9393,
+   "ice_pct": 0.0,
+   "osm_max": 0.505,
+   "vmin": 0.8092,
+   "hours_below_threshold": 0.0,
+   "core_lag_c": 0.0101,
+   "v_end": 0.9656
+  },
+  {
+   "id": "A2",
+   "label": "Partial freezing -10 C",
+   "geometry": "slab",
+   "half_thickness_mm": 0.15,
+   "hold_c": -10.0,
+   "nucleation": true,
+   "tf0_c": -0.9393,
+   "ice_pct": 87.9,
+   "osm_max": 5.3763,
+   "vmin": 0.3614,
+   "hours_below_threshold": 24.7958,
+   "core_lag_c": 0.5778,
+   "v_end": 0.9693
+  },
+  {
+   "id": "A3",
+   "label": "Optimized PF -15 C (10% PEG)",
+   "geometry": "slab",
+   "half_thickness_mm": 0.15,
+   "hold_c": -15.0,
+   "nucleation": true,
+   "tf0_c": -1.1532,
+   "ice_pct": 89.5,
+   "osm_max": 8.0645,
+   "vmin": 0.3482,
+   "hours_below_threshold": 25.5792,
+   "core_lag_c": 0.3657,
+   "v_end": 0.948
+  },
+  {
+   "id": "A4",
+   "label": "Frog cocktail -18.18 C",
+   "geometry": "slab",
+   "half_thickness_mm": 0.15,
+   "hold_c": -18.18,
+   "nucleation": true,
+   "tf0_c": -0.9858,
+   "ice_pct": 91.7,
+   "osm_max": 9.7742,
+   "vmin": 0.3378,
+   "hours_below_threshold": 26.2596,
+   "core_lag_c": 0.4132,
+   "v_end": 0.9699
+  },
+  {
+   "id": "A5",
+   "label": "Intact kidney -15 C",
+   "geometry": "sphere",
+   "half_thickness_mm": 5.0,
+   "hold_c": -15.0,
+   "nucleation": true,
+   "tf0_c": -1.1532,
+   "ice_pct": 89.5,
+   "osm_max": 8.0645,
+   "vmin": 0.3483,
+   "hours_below_threshold": 25.5833,
+   "core_lag_c": 5.719,
+   "v_end": 0.7069
+  }
+ ]
+}

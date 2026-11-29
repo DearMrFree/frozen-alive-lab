@@ -1,0 +1,85 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/programmes.schema.json",
+ "title": "programmes",
+ "description": "The six research programmes.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "chapters",
+     "claims",
+     "datasets",
+     "funding",
+     "id",
+     "instruments",
+     "open",
+     "question",
+     "short",
+     "studies",
+     "title",
+     "why"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "RP1–RP6."
+     },
+     "title": {
+      "type": "string",
+      "description": "Programme title."
+     },
+     "short": {
+      "type": "string",
+      "description": "One-line description."
+     },
+     "question": {
+      "type": "string",
+      "description": "The programme's question."
+     },
+     "why": {
+      "type": "string",
+      "description": "Why it matters."
+     },
+     "claims": {
+      "type": "array",
+      "description": "Claims it rests on."
+     },
+     "open": {
+      "type": "array",
+      "description": "Open claims and missing parameters it exists to resolve."
+     },
+     "studies": {
+      "type": "array",
+      "description": "Studies in the programme."
+     },
+     "chapters": {
+      "type": "array",
+      "description": "Textbook pages (slugs)."
+     },
+     "instruments": {
+      "type": "array",
+      "description": "Virtual-lab instruments."
+     },
+     "funding": {
+      "type": "array",
+      "description": "Funding programmes (FP identifiers)."
+     },
+     "datasets": {
+      "type": "array",
+      "description": "Datasets (D identifiers)."
+     }
+    }
+   }
+  }
+ }
+}

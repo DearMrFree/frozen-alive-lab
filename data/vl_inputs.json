@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Measured parameters and validation datasets used by the virtual lab. V29 and V30 are open gaps."
+ },
+ "items": [
+  {
+   "id": "V01",
+   "parameter": "Hydraulic conductivity (Lpg), wood frog liver",
+   "value": "1.76",
+   "units": "µm/min/atm",
+   "system": "Liver tissue; fitted to 5 °C/min DSC + cryomicroscopy",
+   "model_use": "Water-transport (Mazur/Krogh) ODE",
+   "source": "Barratt, Devireddy, Storey & Bischof 1998, Ann NY Acad Sci 858:284–297",
+   "verified": "Verified"
+  },
+  {
+   "id": "V02",
+   "parameter": "Activation energy of Lp (ELp), wood frog liver",
+   "value": "75.5",
+   "units": "kcal/mol",
+   "system": "Same",
+   "model_use": "Arrhenius temperature dependence of Lp",
+   "source": "Barratt 1998",
+   "verified": "Verified"
+  },
+  {
+   "id": "V03",
+   "parameter": "Osmotically inactive volume (Vb)",
+   "value": "0.4",
+   "units": "× isotonic volume",
+   "system": "Liver hepatocytes",
+   "model_use": "Boyle–van 't Hoff limit",
+   "source": "Barratt 1998",
+   "verified": "Verified"
+  },
+  {
+   "id": "V04",
+   "parameter": "Liver tissue composition",
+   "value": "74% cellular / 26% vascular",
+   "units": "volume fraction",
+   "system": "Control liver, stereology",
+   "model_use": "Tissue geometry",
+   "source": "Barratt 1998",
+   "verified": "Verified"
+  },
+  {
+   "id": "V05",
+   "parameter": "Krogh geometry",
+   "value": "Sinusoid spacing 64 µm; sinusoid radius 18.4 µm; hepatocyte 16 µm; 24% of hepatocytes not touching vasculature",
+   "units": "µm / %",
+   "system": "Liver",
+   "model_use": "Modified Krogh cylinder model",
+   "source": "Barratt 1998",
+   "verified": "Verified"
+  },
+  {
+   "id": "V06",
+   "parameter": "Dehydration vs cooling rate",
+   "value": "Complete at 2 °C/min; incomplete at 5 °C/min",
+   "units": "—",
+   "system": "Liver tissue",
+   "model_use": "Validation target for intracellular-ice risk",
+   "source": "Barratt 1998",
+   "verified": "Verified"
+  },
+  {
+   "id": "V07",
+   "parameter": "Body water converted to ice (max)",
+   "value": "65–70",
+   "units": "% of total body water",
+   "system": "Whole frog",
+   "model_use": "Upper bound on ice fraction",
+   "source": "Storey et al. 2021 (P38)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V08",
+   "parameter": "Time to maximum ice",
+   "value": "Often 15–20",
+   "units": "hours",
+   "system": "Whole frog",
+   "model_use": "Freezing-kinetics validation",
+   "source": "Storey et al. 2021 (P38)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V09",
+   "parameter": "Peak glucose during freezing",
+   "value": "Blood 257 µmol/mL; liver 188, heart 140, kidney 74, leg muscle 28 µmol/g",
+   "units": "µmol/mL, µmol/g wet wt",
+   "system": "Lab freezing",
+   "model_use": "Glucose-distribution validation",
+   "source": "Storey & Storey 1986 (P59)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V10",
+   "parameter": "Liver glucose output rate and half-time",
+   "value": "20 µmol/g/h over first 7 h; t½ 5 h",
+   "units": "µmol/g/h; h",
+   "system": "Liver",
+   "model_use": "Glycogenolysis rate constant",
+   "source": "Storey & Storey 1986 (P59)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V11",
+   "parameter": "Glucose in frozen frogs (second dataset)",
+   "value": "Blood 185 ± 40; liver 388, heart 198, kidney 121, muscle 27",
+   "units": "µmol/mL; µmol/g wet wt",
+   "system": "Frozen at about −2 °C",
+   "model_use": "Independent validation set",
+   "source": "Storey 1985 (P60)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V12",
+   "parameter": "Liver glycogen consumed on freezing",
+   "value": ">700",
+   "units": "µmol/g wet wt",
+   "system": "Liver",
+   "model_use": "Glycogen pool size",
+   "source": "Storey 1985 (P60)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V13",
+   "parameter": "Organ water loss and cryoprotectant in remaining fluid",
+   "value": "Muscle loses up to 1/2 of water, liver up to 2/3; cryoprotectant up to 0.2 M (muscle) and 2.1 M (liver)",
+   "units": "fraction; M",
+   "system": "Alaska frogs frozen to −8 or −16 °C",
+   "model_use": "Organ-level dehydration and solute validation",
+   "source": "Costanzo et al. 2015 (P22)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V14",
+   "parameter": "Plasma urea, Alaska frogs",
+   "value": "~10 (late summer) → 85.5 ± 2.9 (hydrated) or 186.9 ± 12.4 (restricted moisture)",
+   "units": "µmol/mL",
+   "system": "Winter conditioning",
+   "model_use": "Urea input by phenotype",
+   "source": "Costanzo et al. 2015 (P22)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V15",
+   "parameter": "Unidentified plasma osmolyte",
+   "value": "~75",
+   "units": "mOsmol/kg",
+   "system": "Winter-conditioned Alaska frogs",
+   "model_use": "Osmotic balance term (unknown solute)",
+   "source": "Costanzo et al. 2015 (P22)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V16",
+   "parameter": "Urea accumulation, Ohio-region frogs",
+   "value": "65 mmol/L in field; ≥90 mmol/L under dry lab conditions; falls to ~2 when water is plentiful",
+   "units": "mmol/L",
+   "system": "Outdoor enclosure and lab",
+   "model_use": "Temperate phenotype input",
+   "source": "Costanzo & Lee 2005 (P11)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V17",
+   "parameter": "Urea loading and survival",
+   "value": "70 µmol/mL urea: 100% survival vs 64% (saline) after freezing at −4 °C",
+   "units": "% survival",
+   "system": "Whole frogs",
+   "model_use": "Dose–response validation",
+   "source": "Costanzo & Lee 2008 (P12)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V18",
+   "parameter": "Alaska plasma solutes",
+   "value": "Urea 106 ± 10; unidentified solute ~73",
+   "units": "µmol/mL",
+   "system": "Winter frogs",
+   "model_use": "Cross-check of V14/V15",
+   "source": "Costanzo et al. 2013 (P18)",
+   "verified": "Partly verified"
+  },
+  {
+   "id": "V19",
+   "parameter": "Lethal limits and field exposure",
+   "value": "Temperate −3 to −6 °C; Alaska lab −16 °C; field minima to −18.1 °C; field freeze 193 ± 11 days at Oct–May mean −6.3 °C",
+   "units": "°C; days",
+   "system": "Lab and field",
+   "model_use": "Boundary conditions and survival targets",
+   "source": "Costanzo 2013 (P18); Larson 2014 (P19)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V20",
+   "parameter": "Frog body mass in field study",
+   "value": "14 ± 1.2",
+   "units": "g",
+   "system": "Interior Alaska, n = 18",
+   "model_use": "Thermal mass for heat-transfer model",
+   "source": "Larson et al. 2014 (P19)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V21",
+   "parameter": "Erythrocyte freeze–thaw injury",
+   "value": "Hemolysis in saline at ≤ −4 °C; 1,500 mM glycerol cut hemolysis 94%, 1,500 mM glucose 84%; osmotic fragility 1,938 (hypertonic) and 49 (hypotonic) mOsm",
+   "units": "% ; mOsm",
+   "system": "In vitro, R. sylvatica erythrocytes",
+   "model_use": "Cell-level survival model validation",
+   "source": "Am J Physiol 261:R1346–R1350 (1991), doi 10.1152/ajpregu.1991.261.6.r1346",
+   "verified": "Verified"
+  },
+  {
+   "id": "V22",
+   "parameter": "li16 induction",
+   "value": "mRNA 3.7×, protein 2.4× after 24 h freezing",
+   "units": "fold",
+   "system": "Liver",
+   "model_use": "Gene-expression module",
+   "source": "McNally 2002 (P09)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V23",
+   "parameter": "Fr10 ice-recrystallization inhibition",
+   "value": "30 µM → 40% smaller mean grain size; Tm 50.8 °C",
+   "units": "µM; %",
+   "system": "Splat assay",
+   "model_use": "Ice-recrystallization (Ostwald ripening) module",
+   "source": "Le Tri 2019 (P32)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V24",
+   "parameter": "Liver GDH in frozen frogs",
+   "value": "+39% activity (22 °C); +25% Vmax (5 °C); ~60% lower Km (glutamate, NAD+)",
+   "units": "%",
+   "system": "Purified enzyme",
+   "model_use": "Urea-synthesis module",
+   "source": "Green & Storey 2017 (P27)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V25",
+   "parameter": "Mammalian comparison: human hepatocyte Lp",
+   "value": "1.6 × 10⁻¹³; activation energy 2.4 × 10⁵",
+   "units": "m/(Pa·s); J/mol",
+   "system": "Freshly isolated human hepatocytes",
+   "model_use": "Frog-vs-human translation runs",
+   "source": "UMN publication 'Cryobiophysical parameters for freshly isolated human hepatocytes'",
+   "verified": "Partly verified"
+  },
+  {
+   "id": "V26",
+   "parameter": "Mammalian comparison: ELp by species",
+   "value": "Pig hepatocytes 480; human 216; HepG2/C3A 121",
+   "units": "kJ/mol",
+   "system": "Cryomicroscopy",
+   "model_use": "Translation runs",
+   "source": "Cell Transplantation 6(2):173–183 (1997)",
+   "verified": "Verified"
+  },
+  {
+   "id": "V27",
+   "parameter": "Organ benchmarks (validation targets)",
+   "value": "Rat liver −6 °C 72/96 h (P21); human liver −4 °C, +27 h (P35); rat liver −10/−15 °C 5 d (P43) and −15 °C 10 d simulated (P53); mouse heart −8 °C 96/144 h (P37); pig liver −2 °C 48 h (P45); rat kidney vitrified 100 d (P44)",
+   "units": "—",
+   "system": "Published studies",
+   "model_use": "Organ Benchmarker — replace placeholder numbers",
+   "source": "Literature tab",
+   "verified": "Verified"
+  },
+  {
+   "id": "V28",
+   "parameter": "Physical constants",
+   "value": "Cryoscopic constant of water 1.86 K·kg/mol; latent heat of fusion ~334 J/g",
+   "units": "—",
+   "system": "Standard values",
+   "model_use": "Freezing-point and heat-release terms",
+   "source": "Textbook constants",
+   "verified": "Standard"
+  },
+  {
+   "id": "V29",
+   "parameter": "GAP: solute permeability (Ps) for glucose and urea",
+   "value": "Not found",
+   "units": "—",
+   "system": "Any wood frog cell type",
+   "model_use": "Needed for the two-parameter transport model",
+   "source": "—",
+   "verified": "Gap — first wet-lab target"
+  },
+  {
+   "id": "V30",
+   "parameter": "GAP: Lp for wood frog kidney, heart and brain tissue",
+   "value": "Not found (only liver, V01)",
+   "units": "—",
+   "system": "Tissues the founding team plans to study",
+   "model_use": "Needed before simulating those organs",
+   "source": "—",
+   "verified": "Gap — first wet-lab target"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "updated": "2026-11-28"
+ },
+ "items": [
+  {
+   "id": "D01",
+   "resource": "Wood frog reference genome",
+   "identifier": "GCA_028564925.1 (aRanSyl1.merge)",
+   "holds": "Chromosome-level assembly: 5,150,352,190 bp; scaffold N50 611 Mb; contig N50 2.5 Mb; 4,861 scaffolds. Vertebrate Genomes Project (G10K), released 9 Feb 2023, BioProject PRJNA910823.",
+   "verified": "Verified by live query (NCBI Datasets v2, 28 Nov 2026)",
+   "access": "NCBI Datasets; UCSC GenArk hub",
+   "note": "No NCBI annotation. Lift over from Rana temporaria or Rana dybowskii (P80)."
+  },
+  {
+   "id": "D02",
+   "resource": "UCSC GenArk hub for the assembly",
+   "identifier": "hgdownload.soe.ucsc.edu/hubs/GCA/028/564/925/GCA_028564925.1/",
+   "holds": "2bit, FASTA, chrom sizes, RepeatMasker",
+   "verified": "Verified",
+   "access": "HTTP download",
+   "note": "Files updated Oct 2026"
+  },
+  {
+   "id": "D03",
+   "resource": "Common frog genome (annotation donor)",
+   "identifier": "Rana temporaria (Wellcome Open Res 2021; 4.11 Gb, 13 chromosomes)",
+   "holds": "Annotated ranid genome, 23,707 protein-coding genes",
+   "verified": "Verified",
+   "access": "NCBI",
+   "note": "Used for liftover to wood frog"
+  },
+  {
+   "id": "D04",
+   "resource": "Bullfrog draft genome",
+   "identifier": "GenBank LIAG00000000; BioProject PRJNA285814",
+   "holds": "First ranid genome (5.8 Gbp)",
+   "verified": "Verified",
+   "access": "NCBI; Zenodo v4",
+   "note": "Comparative genomics"
+  },
+  {
+   "id": "D05",
+   "resource": "NCBI Taxonomy",
+   "identifier": "TaxID 45438 (Lithobates/Rana sylvatica)",
+   "holds": "Taxon record",
+   "verified": "Not re-checked",
+   "access": "E-utilities",
+   "note": "NCBI unreachable from this workspace Valid name per ITIS / Amphibian Species of the World 6.2: Boreorana sylvatica (C51)."
+  },
+  {
+   "id": "D06",
+   "resource": "Freeze-responsive gene accessions",
+   "identifier": "fr10: UniProt Q91335, EMBL U44831 · li16: Q9DG71, AF175980 · fr47: Q8JGN4, AY100690",
+   "holds": "mRNA and protein records for the three frog-specific freeze-responsive genes",
+   "verified": "Verified by live query (Claude Science: UniProt and NCBI, 29 Nov 2026 UTC)",
+   "access": "E-utilities",
+   "note": "AY100690 is fr47, not li16, as earlier materials stated (E24, E39)."
+  },
+  {
+   "id": "D07",
+   "resource": "AlphaFold DB models",
+   "identifier": "Q91335 (Fr10, pLDDT 52.3) · Q9DG71 (Li16, 77.6) · Q8JGN4 (Fr47, 50.5)",
+   "holds": "Predicted structures for the three freeze-responsive proteins",
+   "verified": "Verified by live query (Claude Science, AlphaFold DB)",
+   "access": "E-utilities",
+   "note": "Fr10 and Fr47 are low-confidence models; see C52."
+  },
+  {
+   "id": "D08",
+   "resource": "SRA / GEO",
+   "identifier": "txid45438[Organism] — 818 SRA runs across 17 BioProjects; liver freeze–thaw RNA-seq PRJNA1247543",
+   "holds": "Transcriptomes incl. RNA-seq used by Douglas 2026",
+   "verified": "Verified by live query (Claude Science: NCBI E-utilities, 29 Nov 2026 UTC)",
+   "access": "E-utilities / SRA Toolkit",
+   "note": "Relevance of each BioProject not yet triaged; reanalysis is study ST12."
+  },
+  {
+   "id": "D09",
+   "resource": "UniProtKB",
+   "identifier": "organism_id:45438 — 201 UniProtKB entries",
+   "holds": "Protein records",
+   "verified": "Verified by live query (Claude Science, 29 Nov 2026 UTC)",
+   "access": "UniProt REST",
+   "note": "Includes SOD1, SOD2, CKM, ATP2A1, ADP/ATP translocase."
+  },
+  {
+   "id": "D10",
+   "resource": "GBIF occurrences",
+   "identifier": "GBIF species key 2427072 — 107,851 occurrences (59,186 human observations; 46,907 preserved specimens)",
+   "holds": "Occurrence records",
+   "verified": "Verified by live query (GBIF API, 28 Nov 2026)",
+   "access": "GBIF API",
+   "note": "Earlier materials gave key 2427185 (E24). Largest contributors: iNaturalist research grade (52,607) and Yale Peabody Herpetology (24,870)."
+  },
+  {
+   "id": "D11",
+   "resource": "iNaturalist observations",
+   "identifier": "iNaturalist taxon 66012 — 76,614 observations by 29,789 observers (70,695 research grade)",
+   "holds": "Citizen observations with photos and audio",
+   "verified": "Verified by live query (iNaturalist API, 28 Nov 2026)",
+   "access": "iNaturalist API",
+   "note": "Counts drift daily; the lab console fetches them live."
+  },
+  {
+   "id": "D12",
+   "resource": "NPS Alaska acoustic monitoring",
+   "identifier": "Larsen et al. 2021, Ecol Indic 131:108142",
+   "holds": "Passive acoustic recordings and call-detection method",
+   "verified": "Verified",
+   "access": "Contact NPS",
+   "note": "Template for AI call detection"
+  },
+  {
+   "id": "D13",
+   "resource": "AlphaFold reference structures",
+   "identifier": "Human SLC2A2/GLUT2 P11168 (pLDDT 86.6) · GLUD1 P00367 (90.2)",
+   "holds": "Comparator models for the transporter and enzyme panels",
+   "verified": "Verified by live query (Claude Science, AlphaFold DB)",
+   "access": "alphafold.ebi.ac.uk/api/prediction/<UniProt>",
+   "note": "Used in C52 as the confidence baseline."
+  }
+ ]
+}

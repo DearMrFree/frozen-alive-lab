@@ -1,0 +1,70 @@
+PARAMETER PROVENANCE
+========================================================================
+
+[CellParams]
+  Lp_ref                   = 0.2
+  Ea_Lp                    = 55000.0
+  T_ref                    = 293.15
+  radius0                  = 10.0
+  vb_frac                  = 0.3
+  lethal_vol_frac          = 0.4
+  lysis_vol_frac           = 1.5
+  source                   = [PROVISIONAL] hepatocyte / renal-tubule cryobiology ranges
+
+[ThermalParams]
+  rho                      = 1050.0
+  water_frac               = 0.76
+  bound_frac               = 0.03
+  cp_dry                   = 1600.0
+  cp_water                 = 4186.0
+  cp_ice                   = 2050.0
+  L_fusion                 = 334000.0
+  k_unfrozen               = 0.52
+  k_frozen                 = 2.0
+  source                   = [PROVISIONAL] standard soft-tissue / ice thermal tables
+
+[Geometry]
+  shape                    = slab
+  half_thickness_m         = 0.00015
+  n_nodes                  = 41
+  h_surface                = 500.0
+
+[Protocol]
+  name                     = partial_freezing_-15C
+  T_load                   = 4.0
+  load_minutes             = 60.0
+  n_load_steps             = 3
+  T_nucleation             = -1.5
+  ramp_C_per_min           = -0.1
+  T_hold                   = -15.0
+  hold_hours               = 24.0
+  rewarm_C_per_min         = 0.5
+  T_final                  = 4.0
+  allow_nucleation         = True
+
+[Solutes - wood frog baseline]
+  salts      ext=0.235 int=0.235 perm=False sigma=1.0 Ps=0.0  [PROVISIONAL] amphibian Ringer osmolality
+  urea       ext=0.095 int=0.095 perm=True sigma=0.85 Ps=2.0  [COMPENDIUM] urea 90-100 mM; [PROVISIONAL] Ps, Ea, sigma
+  glucose    ext=0.250 int=0.030 perm=True sigma=0.9 Ps=0.45  [COMPENDIUM] 40-60x surge; [PROVISIONAL] Ps, Ea, sigma
+
+[Solutes - mammalian partial-freezing cocktail]
+  salts      ext=0.290 int=0.290 perm=False sigma=1.0 Ps=0.0  [PROVISIONAL] UW/HTK base osmolality
+  3-OMG      ext=0.200 int=0.000 perm=True sigma=0.9 Ps=0.2  [COMPENDIUM] 3-OMG arm; [PROVISIONAL] Ps, Ea, sigma
+  PEG        ext=0.015 int=0.000 perm=False sigma=1.0 Ps=0.0  [COMPENDIUM] 10% PEG (Ozgur 2024); [PROVISIONAL] osmolality
+
+[Compendium validation targets]
+  frog_mass_g                          = 14.0
+  frog_hold_C                          = -3.0
+  ice_halftime_h                       = 6.5
+  ice_rate_pct_per_h                   = 2.0
+  ice_plateau_frac                     = (0.65, 0.7)
+  ice_time_to_max_h                    = 24.0
+  body_fluid_freezing_point_C          = -0.5
+  subarctic_limit_C                    = -18.18
+  nucleation_window_C                  = (-0.5, -2.0)
+  ramp_window_C_per_min                = (-0.1, -1.0)
+  slice_thickness_um                   = (250.0, 500.0)
+  urea_mM                              = (90.0, 100.0)
+  glucose_surge_fold                   = (40.0, 60.0)
+  edema_pct_PF_vs_optimized            = (51.4, 10.3)
+  Fr10_grain_reduction_pct_at_30uM     = 40.0

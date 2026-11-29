@@ -1,0 +1,73 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/labs.schema.json",
+ "title": "labs",
+ "description": "Labs, institutes and companies. L = academic/hospital, C = company.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "chapters",
+     "contributions",
+     "focus",
+     "id",
+     "institution",
+     "leads",
+     "location",
+     "name",
+     "source",
+     "status",
+     "type",
+     "verified"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "leads": {
+      "type": "string"
+     },
+     "institution": {
+      "type": "string"
+     },
+     "location": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "focus": {
+      "type": "string"
+     },
+     "contributions": {
+      "type": "string"
+     },
+     "chapters": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

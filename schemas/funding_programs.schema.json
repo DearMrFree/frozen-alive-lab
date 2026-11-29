@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/funding_programs.schema.json",
+ "title": "funding_programs",
+ "description": "funding_programs",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "agency",
+     "focus",
+     "id",
+     "program",
+     "relevance",
+     "size",
+     "status",
+     "url",
+     "verified"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "program": {
+      "type": "string"
+     },
+     "agency": {
+      "type": "string"
+     },
+     "focus": {
+      "type": "string"
+     },
+     "size": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "relevance": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

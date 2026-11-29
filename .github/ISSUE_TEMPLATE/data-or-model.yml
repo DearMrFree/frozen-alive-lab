@@ -1,0 +1,15 @@
+name: Data or model problem
+description: A broken file, a failing test, a model that disagrees with a measurement, or a database query that no longer works.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      placeholder: python -m pytest tests -q

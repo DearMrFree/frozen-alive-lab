@@ -1,0 +1,57 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/vl_inputs.schema.json",
+ "title": "vl_inputs",
+ "description": "Measured parameters and validation datasets used by the virtual lab. V29 and V30 are open gaps.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "model_use",
+     "parameter",
+     "source",
+     "system",
+     "units",
+     "value",
+     "verified"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "parameter": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     },
+     "units": {
+      "type": "string"
+     },
+     "system": {
+      "type": "string"
+     },
+     "model_use": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

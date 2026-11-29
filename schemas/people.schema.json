@@ -1,0 +1,57 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/people.schema.json",
+ "title": "people",
+ "description": "Who does the work. Founders are people; the AI systems are listed with what each is and is not permitted to do.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "bio",
+     "id",
+     "kind",
+     "name",
+     "role"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": "string"
+     },
+     "bio": {
+      "type": "string"
+     },
+     "links": {
+      "type": "array"
+     },
+     "focus": {
+      "type": "array"
+     },
+     "may": {
+      "type": "array"
+     },
+     "may_not": {
+      "type": "array"
+     }
+    }
+   }
+  }
+ }
+}

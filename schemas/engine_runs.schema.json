@@ -1,0 +1,77 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/engine_runs.schema.json",
+ "title": "engine_runs",
+ "description": "Model predictions under provisional parameters. 'Hours below threshold' uses an assumed shrinkage threshold of V/V0 = 0.4 and is not a survival estimate.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "core_lag_c",
+     "geometry",
+     "half_thickness_mm",
+     "hold_c",
+     "hours_below_threshold",
+     "ice_pct",
+     "id",
+     "label",
+     "nucleation",
+     "osm_max",
+     "tf0_c",
+     "v_end",
+     "vmin"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "geometry": {
+      "type": "string"
+     },
+     "half_thickness_mm": {
+      "type": "number"
+     },
+     "hold_c": {
+      "type": "number"
+     },
+     "nucleation": {
+      "type": "boolean"
+     },
+     "tf0_c": {
+      "type": "number"
+     },
+     "ice_pct": {
+      "type": "number"
+     },
+     "osm_max": {
+      "type": "number"
+     },
+     "vmin": {
+      "type": "number"
+     },
+     "hours_below_threshold": {
+      "type": "number"
+     },
+     "core_lag_c": {
+      "type": "number"
+     },
+     "v_end": {
+      "type": "number"
+     }
+    }
+   }
+  }
+ }
+}

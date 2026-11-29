@@ -1,0 +1,24 @@
+name: Report a correction
+description: Something on the site, in the textbook or in the data is wrong.
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where it appears
+      placeholder: ch04-glucose.html, claim C22, data/literature.json P06
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What it says
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What the source says, with the source
+      description: A primary source with a DOI, and the exact number or wording.
+    validations:
+      required: true

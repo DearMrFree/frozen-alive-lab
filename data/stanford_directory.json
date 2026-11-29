@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Proposed Stanford collaborators from the founders' V2 compendium. Use each person's official Stanford profile for contact."
+ },
+ "items": [
+  {
+   "id": "SF01",
+   "name": "Hiromitsu (Hiro) Nakauchi, MD, PhD",
+   "role": "Professor of Genetics, Institute for Stem Cell Biology & Regenerative Medicine",
+   "alignment": "Nature-inspired static organ preservation (TorPause preprint, P61)",
+   "wave": 1,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF02",
+   "name": "Joydeep Bhadury, PhD",
+   "role": "Senior research scientist, Nakauchi lab",
+   "alignment": "Lead scientist on nature-inspired static organ preservation (per compendium)",
+   "wave": 1,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF03",
+   "name": "Utkan Demirci, PhD",
+   "role": "Professor, BAMM Labs (Radiology)",
+   "alignment": "Biopreservation, cryopreservation microchips and preservation hardware",
+   "wave": 1,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF04",
+   "name": "Lauren A. O'Connell, PhD",
+   "role": "Associate Professor of Biology",
+   "alignment": "Amphibian functional genomics and frog husbandry/IACUC experience",
+   "wave": 2,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF05",
+   "name": "Anne Brunet, PhD",
+   "role": "Professor of Genetics",
+   "alignment": "Vertebrate suspended animation (killifish diapause), epigenetic switches",
+   "wave": 2,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF06",
+   "name": "Carol Chen, MD",
+   "role": "Surgical Director of Heart Transplantation",
+   "alignment": "Allograft preservation and heart transplant endpoints",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF07",
+   "name": "Yasuhiro Shudo, MD, PhD",
+   "role": "Cardiothoracic Surgery",
+   "alignment": "Ex vivo heart perfusion and transplantation",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF08",
+   "name": "Kiran Khush, MD",
+   "role": "Professor of Cardiovascular Medicine",
+   "alignment": "Donor heart evaluation and acceptance criteria",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF09",
+   "name": "Stephan Busque, MD",
+   "role": "Professor of Surgery, Abdominal Transplantation",
+   "alignment": "Kidney, pancreas and liver transplantation",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF10",
+   "name": "Aaron D. Gitler, PhD",
+   "role": "Professor of Genetics",
+   "alignment": "ALS and neurodegeneration; human brain tissue",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  },
+  {
+   "id": "SF11",
+   "name": "John W. Day, MD, PhD",
+   "role": "Director, Stanford Neuromuscular Biobank",
+   "alignment": "Human tissue biobanking and IRB/MTA governance",
+   "wave": 3,
+   "verified": "Unverified — names and roles from the V2 compendium; contact details withheld from the public build"
+  }
+ ]
+}

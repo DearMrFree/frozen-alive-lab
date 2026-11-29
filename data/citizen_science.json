@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "updated": "2026-11-28"
+ },
+ "items": [
+  {
+   "id": "CS01",
+   "program": "FrogWatch USA",
+   "run_by": "Coordinated by Akron Zoo; 100+ local chapters (zoos, parks, extension offices)",
+   "region": "USA",
+   "volunteers_do": "Learn calls; repeat evening call surveys at one wetland using a calling-intensity index",
+   "relevance": "Wood frog calls are among the first each spring",
+   "status": "Active (2026 trainings)",
+   "verified": "Verified",
+   "url": "https://www.akronzoo.org/frogwatch-usa-volunteers"
+  },
+  {
+   "id": "CS02",
+   "program": "FrogWatch-Lite (iNaturalist)",
+   "run_by": "Saint Louis Zoo chapter",
+   "region": "USA",
+   "volunteers_do": "Log frog observations or recordings in iNaturalist",
+   "relevance": "Low-barrier entry point",
+   "status": "Active (Mar 2026 webinar)",
+   "verified": "Verified",
+   "url": "https://stlzoo.org/education/education-programs/frogwatch-usa"
+  },
+  {
+   "id": "CS03",
+   "program": "Minnesota Statewide FrogWatch",
+   "run_by": "Minnesota DNR Nongame Wildlife Program",
+   "region": "Minnesota",
+   "volunteers_do": "Register a long-term wetland site and run calling surveys",
+   "relevance": "Long-term statewide dataset",
+   "status": "Active (2026)",
+   "verified": "Verified",
+   "url": "https://www.dnr.state.mn.us/volunteering/frogtoad_survey"
+  },
+  {
+   "id": "CS04",
+   "program": "Alaska Wood Frog Monitoring Project",
+   "run_by": "Alaska Dept. of Fish & Game",
+   "region": "Southcentral and Interior Alaska",
+   "volunteers_do": "Roadside or backyard calling surveys; report sightings",
+   "relevance": "Directly targets the subarctic population in the book",
+   "status": "Existed (2009–2010 forms); current activity not confirmed",
+   "verified": "Partly verified",
+   "url": "https://adfg.alaska.gov/static/research/programs/citizenscience/pdfs/woodfrog_data_form_2010.pdf"
+  },
+  {
+   "id": "CS05",
+   "program": "LEO Network wood frog project",
+   "run_by": "Local Environmental Observer network; started by Mark Spangler (UAF)",
+   "region": "Alaska",
+   "volunteers_do": "Report eggs, tadpoles and adults",
+   "relevance": "Northern range limits",
+   "status": "Started 2016; current status not confirmed",
+   "verified": "Partly verified",
+   "url": "https://www.leonetwork.org/posts/show/561D9051-DD9C-44AD-959F-1638E37C3A23"
+  },
+  {
+   "id": "CS06",
+   "program": "Vermont Vernal Pool Monitoring Project (VPMon)",
+   "run_by": "Vermont Center for Ecostudies",
+   "region": "Vermont",
+   "volunteers_do": "Egg-mass counts, audio recorders for chorusing, temperature loggers",
+   "relevance": "Wood frog egg masses are a core metric",
+   "status": "Active",
+   "verified": "Verified",
+   "url": "https://vtecostudies.org/wp-content/uploads/2021/02/VPMon_Manual_2.3.1.pdf"
+  },
+  {
+   "id": "CS07",
+   "program": "West Virginia Vernal Pool Monitoring Program",
+   "run_by": "WV Dept. of Environmental Protection",
+   "region": "West Virginia",
+   "volunteers_do": "Map and monitor vernal pools; egg-mass observations",
+   "relevance": "Breeding habitat",
+   "status": "Active",
+   "verified": "Verified",
+   "url": "https://dep.wv.gov/WWE/getinvolved/Pages/Vernal-Pool-Monitoring.aspx"
+  },
+  {
+   "id": "CS08",
+   "program": "Michigan Vernal Pool Patrol",
+   "run_by": "Michigan Natural Features Inventory and partners",
+   "region": "Michigan",
+   "volunteers_do": "Find pools; count egg masses",
+   "relevance": "Breeding habitat",
+   "status": "Active (per Audubon)",
+   "verified": "Verified",
+   "url": "https://www.audubon.org/news/protect-vernal-pools-we-have-find-them-first"
+  },
+  {
+   "id": "CS09",
+   "program": "Jug Bay Vernal Pool Monitoring Program",
+   "run_by": "Jug Bay Wetlands Sanctuary",
+   "region": "Maryland",
+   "volunteers_do": "Map pools, record hydroperiod, document wood frog and salamander use",
+   "relevance": "Southern-range comparison site",
+   "status": "Active (45 volunteers in 2023)",
+   "verified": "Verified",
+   "url": "https://docs.google.com/document/d/1cO0blGDMIGgr7t-pQ6ZKIIisMYBN9653/export?format=pdf"
+  },
+  {
+   "id": "CS10",
+   "program": "USFWS / USGS Northeast refuge vernal pool monitoring",
+   "run_by": "US Fish & Wildlife Service with USGS",
+   "region": "US Northeast",
+   "volunteers_do": "Volunteer-led egg-mass monitoring on refuges",
+   "relevance": "Wood frog population trends",
+   "status": "Ongoing (per USFWS)",
+   "verified": "Verified",
+   "url": "https://medium.com/usfishandwildlifeservicenortheast/location-location-location-9d15f87f3994"
+  }
+ ]
+}

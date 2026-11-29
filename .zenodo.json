@@ -1,0 +1,11 @@
+{
+  "title": "Frozen Alive Lab: an open evidence ledger, textbook and virtual laboratory on wood frog freeze tolerance and organ biostasis",
+  "upload_type": "dataset",
+  "description": "A graded evidence ledger, literature corpus, research programme, simulation models and textbook on the freeze tolerance of the American wood frog and its relevance to organ preservation. Every claim carries a grade and an amendment history; every correction is published.",
+  "creators": [
+    {"name": "Cheteni, Freedom", "orcid": "0009-0006-3507-0094", "affiliation": "research.university"},
+    {"name": "Nasir, Waqas", "affiliation": "research.university"}
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": ["wood frog", "freeze tolerance", "cryobiology", "organ preservation", "biostasis", "evidence synthesis"]
+}

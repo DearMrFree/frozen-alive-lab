@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/errata.schema.json",
+ "title": "errata",
+ "description": "Published corrections, mostly to the founders' earlier materials and to this book.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "fix",
+     "id",
+     "n",
+     "says",
+     "severity",
+     "source",
+     "source_says",
+     "where"
+    ],
+    "properties": {
+     "n": {
+      "type": "integer",
+      "description": "Sequence number."
+     },
+     "where": {
+      "type": "string",
+      "description": "Where the error appeared."
+     },
+     "says": {
+      "type": "string",
+      "description": "What it said."
+     },
+     "source_says": {
+      "type": "string",
+      "description": "What the source actually says."
+     },
+     "source": {
+      "type": "string",
+      "description": "The source."
+     },
+     "severity": {
+      "type": "string",
+      "description": "High · Medium · Low."
+     },
+     "fix": {
+      "type": "string",
+      "description": "The fix applied."
+     },
+     "id": {
+      "type": "string",
+      "description": "E01 onwards."
+     }
+    }
+   }
+  }
+ }
+}

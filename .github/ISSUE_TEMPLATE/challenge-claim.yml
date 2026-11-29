@@ -1,0 +1,25 @@
+name: Challenge a claim's grade
+description: You think a claim is graded too strongly or too weakly.
+labels: ["evidence", "grade"]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim
+      placeholder: C18
+    validations:
+      required: true
+  - type: dropdown
+    id: grade
+    attributes:
+      label: The grade you think it should have
+      options: ["established", "supported", "contested", "unverified", "open"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: The evidence
+      description: Primary sources with DOIs, and what each shows. A disagreement between sources is itself useful.
+    validations:
+      required: true

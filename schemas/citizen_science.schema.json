@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/citizen_science.schema.json",
+ "title": "citizen_science",
+ "description": "citizen_science",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "program",
+     "region",
+     "relevance",
+     "run_by",
+     "status",
+     "url",
+     "verified",
+     "volunteers_do"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "program": {
+      "type": "string"
+     },
+     "run_by": {
+      "type": "string"
+     },
+     "region": {
+      "type": "string"
+     },
+     "volunteers_do": {
+      "type": "string"
+     },
+     "relevance": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

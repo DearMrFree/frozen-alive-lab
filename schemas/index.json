@@ -1,0 +1,156 @@
+{
+ "datasets": [
+  {
+   "name": "benchmarks",
+   "records": 11,
+   "schema": "schemas/benchmarks.schema.json",
+   "json": "data/benchmarks.json",
+   "csv": "data/csv/benchmarks.csv",
+   "description": "Published preservation records (validation targets). Durations in hours as reported."
+  },
+  {
+   "name": "citizen_science",
+   "records": 10,
+   "schema": "schemas/citizen_science.schema.json",
+   "json": "data/citizen_science.json",
+   "csv": "data/csv/citizen_science.csv",
+   "description": "citizen_science"
+  },
+  {
+   "name": "claims",
+   "records": 60,
+   "schema": "schemas/claims.schema.json",
+   "json": "data/claims.json",
+   "csv": "data/csv/claims.csv",
+   "description": "The evidence ledger: every substantive claim the lab makes, graded."
+  },
+  {
+   "name": "contacts",
+   "records": 35,
+   "schema": "schemas/contacts.schema.json",
+   "json": "data/contacts.json",
+   "csv": "data/csv/contacts.csv",
+   "description": "Professional contact routes taken only from official institutional pages or corresponding-author lines. Rendered lightly obfuscated on the public site. Verify before outreach; people move."
+  },
+  {
+   "name": "datasets",
+   "records": 13,
+   "schema": "schemas/datasets.schema.json",
+   "json": "data/datasets.json",
+   "csv": "data/csv/datasets.csv",
+   "description": "Databases, accessions and datasets the lab uses."
+  },
+  {
+   "name": "engine_runs",
+   "records": 5,
+   "schema": "schemas/engine_runs.schema.json",
+   "json": "data/engine_runs.json",
+   "csv": "data/csv/engine_runs.csv",
+   "description": "Model predictions under provisional parameters. 'Hours below threshold' uses an assumed shrinkage threshold of V/V0 = 0.4 and is not a survival estimate."
+  },
+  {
+   "name": "errata",
+   "records": 46,
+   "schema": "schemas/errata.schema.json",
+   "json": "data/errata.json",
+   "csv": "data/csv/errata.csv",
+   "description": "Published corrections, mostly to the founders' earlier materials and to this book."
+  },
+  {
+   "name": "federal_projects",
+   "records": 32,
+   "schema": "schemas/federal_projects.schema.json",
+   "json": "data/federal_projects.json",
+   "csv": "data/csv/federal_projects.csv",
+   "description": "US federal awards in and around the field."
+  },
+  {
+   "name": "funding_fit",
+   "records": 12,
+   "schema": "schemas/funding_fit.schema.json",
+   "json": "data/funding_fit.json",
+   "csv": "data/csv/funding_fit.csv",
+   "description": "Which funding mechanisms fit which study. A fit is a suggestion, not an eligibility ruling: read each solicitation."
+  },
+  {
+   "name": "funding_programs",
+   "records": 13,
+   "schema": "schemas/funding_programs.schema.json",
+   "json": "data/funding_programs.json",
+   "csv": "data/csv/funding_programs.csv",
+   "description": "funding_programs"
+  },
+  {
+   "name": "labs",
+   "records": 38,
+   "schema": "schemas/labs.schema.json",
+   "json": "data/labs.json",
+   "csv": "data/csv/labs.csv",
+   "description": "Labs, institutes and companies. L = academic/hospital, C = company."
+  },
+  {
+   "name": "literature",
+   "records": 80,
+   "schema": "schemas/literature.schema.json",
+   "json": "data/literature.json",
+   "csv": "data/csv/literature.csv",
+   "description": "Every study in the corpus, with what was actually checked."
+  },
+  {
+   "name": "people",
+   "records": 6,
+   "schema": "schemas/people.schema.json",
+   "json": "data/people.json",
+   "csv": "data/csv/people.csv",
+   "description": "Who does the work. Founders are people; the AI systems are listed with what each is and is not permitted to do."
+  },
+  {
+   "name": "programmes",
+   "records": 6,
+   "schema": "schemas/programmes.schema.json",
+   "json": "data/programmes.json",
+   "csv": "data/csv/programmes.csv",
+   "description": "The six research programmes."
+  },
+  {
+   "name": "space_track",
+   "records": 14,
+   "schema": "schemas/space_track.schema.json",
+   "json": "data/space_track.json",
+   "csv": "data/csv/space_track.csv",
+   "description": "space_track"
+  },
+  {
+   "name": "stanford_directory",
+   "records": 11,
+   "schema": "schemas/stanford_directory.schema.json",
+   "json": "data/stanford_directory.json",
+   "csv": "data/csv/stanford_directory.csv",
+   "description": "Proposed Stanford collaborators from the founders' V2 compendium. Use each person's official Stanford profile for contact."
+  },
+  {
+   "name": "studies",
+   "records": 12,
+   "schema": "schemas/studies.schema.json",
+   "json": "data/studies.json",
+   "csv": "data/csv/studies.csv",
+   "description": "The research programme: studies the lab proposes, each closing a named gap."
+  },
+  {
+   "name": "verification",
+   "records": 1,
+   "schema": "schemas/verification.schema.json",
+   "json": "data/verification.json",
+   "csv": "data/csv/verification.csv",
+   "description": "Every verification pass over the ledger."
+  },
+  {
+   "name": "vl_inputs",
+   "records": 30,
+   "schema": "schemas/vl_inputs.schema.json",
+   "json": "data/vl_inputs.json",
+   "csv": "data/csv/vl_inputs.csv",
+   "description": "Measured parameters and validation datasets used by the virtual lab. V29 and V30 are open gaps."
+  }
+ ]
+}

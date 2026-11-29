@@ -1,0 +1,30 @@
+name: Propose a paper for the corpus
+description: A published study, preprint or dataset that bears on wood frog freeze tolerance or organ preservation.
+labels: ["corpus", "proposal"]
+body:
+  - type: input
+    id: doi
+    attributes:
+      label: DOI or stable link
+      placeholder: https://doi.org/10.xxxx/xxxxx
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: What it measured
+      description: The system, the conditions and the numbers, as the paper reports them.
+    validations:
+      required: true
+  - type: input
+    id: claims
+    attributes:
+      label: Claims it bears on (optional)
+      placeholder: C14, C35
+  - type: dropdown
+    id: read
+    attributes:
+      label: How much of it have you read?
+      options: ["Full text", "Abstract only"]
+    validations:
+      required: true

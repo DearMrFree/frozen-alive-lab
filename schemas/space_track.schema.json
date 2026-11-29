@@ -1,0 +1,57 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/space_track.schema.json",
+ "title": "space_track",
+ "description": "space_track",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "item",
+     "relevance",
+     "source",
+     "verified",
+     "what",
+     "who",
+     "year"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "item": {
+      "type": "string"
+     },
+     "who": {
+      "type": "string"
+     },
+     "year": {
+      "type": "string"
+     },
+     "what": {
+      "type": "string"
+     },
+     "relevance": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

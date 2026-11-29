@@ -1,0 +1,81 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/literature.schema.json",
+ "title": "literature",
+ "description": "Every study in the corpus, with what was actually checked.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "chapters",
+     "finding",
+     "id",
+     "labs",
+     "link",
+     "note",
+     "short",
+     "title",
+     "venue",
+     "verified",
+     "year"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Study identifier, P01 onwards. Cited in text as [@P01].",
+      "pattern": "^P[0-9]{2,}$"
+     },
+     "short": {
+      "type": "string",
+      "description": "Short citation, e.g. 'Larson (2014)'."
+     },
+     "title": {
+      "type": "string",
+      "description": "Full title (marked 'to be confirmed' where only an abstract was seen)."
+     },
+     "venue": {
+      "type": "string",
+      "description": "Journal, volume and pages, or preprint server."
+     },
+     "link": {
+      "type": "string",
+      "description": "DOI or stable URL."
+     },
+     "labs": {
+      "type": "string",
+      "description": "Producing laboratories, as L identifiers."
+     },
+     "chapters": {
+      "type": "string",
+      "description": "Textbook chapters that cite it."
+     },
+     "finding": {
+      "type": "string",
+      "description": "What it found, with system, conditions and numbers."
+     },
+     "verified": {
+      "type": "string",
+      "description": "Verified (primary text read) · Partly verified · Not re-checked · Standard reference."
+     },
+     "note": {
+      "type": "string",
+      "description": "Anything a reader should know about the source or its use here."
+     },
+     "year": {
+      "type": "integer",
+      "description": "Publication year."
+     }
+    }
+   }
+  }
+ }
+}

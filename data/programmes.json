@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "The lab's research programmes. Each joins the claims it rests on, the questions it is trying to answer, the studies that would answer them, the chapters that teach it, the instruments that model it and the money that could fund it. Counts on the site are computed from the ledger, never typed."
+ },
+ "items": [
+  {
+   "id": "RP1",
+   "title": "Freeze-tolerance biochemistry",
+   "short": "What the frog does, molecule by molecule",
+   "question": "Which of the frog's molecular responses to freezing are necessary, which are sufficient, and which have been replicated?",
+   "why": "Glucose and urea cryoprotection, enzyme retuning, the frog-specific genes and the epigenetic shutdown are well described, but almost entirely by one laboratory that has now closed. Independent replication, and the first uniform reanalysis of the public sequence data, are the cheapest high-value science available.",
+   "claims": [
+    "C12",
+    "C13",
+    "C15",
+    "C16",
+    "C17",
+    "C19",
+    "C20",
+    "C22",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C52",
+    "C54",
+    "C55",
+    "C56",
+    "C58"
+   ],
+   "open": [
+    "C19",
+    "C22",
+    "C56",
+    "C58"
+   ],
+   "studies": [
+    "ST03",
+    "ST11",
+    "ST12"
+   ],
+   "chapters": [
+    "ch03-autumn",
+    "ch04-glucose",
+    "ch05-urea",
+    "ch06-anaerobic",
+    "ch07-genes"
+   ],
+   "instruments": [
+    "frog",
+    "cocktail"
+   ],
+   "funding": [
+    "FP08",
+    "FP09"
+   ],
+   "datasets": [
+    "D01",
+    "D06",
+    "D07",
+    "D08",
+    "D09"
+   ]
+  },
+  {
+   "id": "RP2",
+   "title": "Biophysics and the virtual laboratory",
+   "short": "The physics of ice in living tissue, computed",
+   "question": "Can the frog's freezing be modelled from measured constants well enough to design experiments before running them?",
+   "why": "Water and solute transport set the timescales of freezing injury. Only wood frog liver has measured transport parameters; no tissue has measured permeability to the frog's own cryoprotectants. Two cheap measurements unblock every model in this lab, including the Claude Science engine.",
+   "claims": [
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C13",
+    "C14"
+   ],
+   "open": [
+    "V29",
+    "V30"
+   ],
+   "studies": [
+    "ST01",
+    "ST02",
+    "ST08"
+   ],
+   "chapters": [
+    "ch02-ice",
+    "ch14-virtual-lab"
+   ],
+   "instruments": [
+    "cell",
+    "colligative",
+    "cocktail"
+   ],
+   "funding": [
+    "FP01",
+    "FP08"
+   ],
+   "datasets": [
+    "D01"
+   ]
+  },
+  {
+   "id": "RP3",
+   "title": "Arrest, thaw and restart",
+   "short": "How a stopped heart starts again",
+   "question": "What restarts the frog's heart after months of frozen arrest, and why does recovery run in the order it does?",
+   "why": "The heart is the first function to return after thaw and nobody knows why. It is the most clinically resonant open question in the field and has had no mechanistic study since the 1990s.",
+   "claims": [
+    "C11",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C21"
+   ],
+   "open": [
+    "C23",
+    "C11"
+   ],
+   "studies": [
+    "ST04",
+    "ST05"
+   ],
+   "chapters": [
+    "ch08-organs",
+    "ch09-thaw"
+   ],
+   "instruments": [
+    "frog"
+   ],
+   "funding": [
+    "FP08"
+   ],
+   "datasets": []
+  },
+  {
+   "id": "RP4",
+   "title": "Translation to organ banking",
+   "short": "From frog to transplant",
+   "question": "Does any wood frog mechanism or molecule improve mammalian organ preservation beyond what engineering alone achieves?",
+   "why": "Subzero organ preservation is well funded and moving fast, all of it in engineering: supercooling, partial freezing, isochoric and vitrification. No one has tested a wood frog molecule in a mammalian cell, tissue or organ. That is the unoccupied position.",
+   "claims": [
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C53",
+    "C57",
+    "C59"
+   ],
+   "open": [
+    "C43",
+    "C59"
+   ],
+   "studies": [
+    "ST06",
+    "ST07"
+   ],
+   "chapters": [
+    "ch11-operating-room",
+    "ch12-pharmacology"
+   ],
+   "instruments": [
+    "benchmark",
+    "cocktail"
+   ],
+   "funding": [
+    "FP01",
+    "FP02",
+    "FP03",
+    "FP04",
+    "FP08",
+    "FP12"
+   ],
+   "datasets": []
+  },
+  {
+   "id": "RP5",
+   "title": "Space biostasis",
+   "short": "Preservation beyond Earth",
+   "question": "How does freeze-tolerant tissue behave under microgravity and deep-space radiation?",
+   "why": "Space agencies plan human stasis around torpor, not freezing, but biopreservation of cells, tissues and organs on long missions is a live engineering need. No wood frog tissue has ever flown, which makes the first flight a genuine first.",
+   "claims": [
+    "C44",
+    "C45",
+    "C46",
+    "C47"
+   ],
+   "open": [
+    "C47"
+   ],
+   "studies": [
+    "ST10"
+   ],
+   "chapters": [
+    "ch13-space"
+   ],
+   "instruments": [],
+   "funding": [
+    "FP13"
+   ],
+   "datasets": []
+  },
+  {
+   "id": "RP6",
+   "title": "Field ecology and citizen science",
+   "short": "The animal where it lives",
+   "question": "How far north, how cold and how long, and are the northern frogs different by inheritance or by experience?",
+   "why": "Tens of thousands of volunteers already record wood frogs. Joined to temperature loggers and a range-edge survey, they can produce the field data the physiology has lacked since the Alaska work of 2014-2016.",
+   "claims": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C50",
+    "C51",
+    "C60"
+   ],
+   "open": [
+    "C05",
+    "C60"
+   ],
+   "studies": [
+    "ST09"
+   ],
+   "chapters": [
+    "ch01-subarctic",
+    "ch10-relatives",
+    "ch16-field",
+    "citizen-science"
+   ],
+   "instruments": [
+    "api"
+   ],
+   "funding": [
+    "FP09"
+   ],
+   "datasets": [
+    "D10",
+    "D11",
+    "D12"
+   ]
+  }
+ ]
+}

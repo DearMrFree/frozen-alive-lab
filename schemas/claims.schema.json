@@ -1,0 +1,77 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/claims.schema.json",
+ "title": "claims",
+ "description": "The evidence ledger: every substantive claim the lab makes, graded.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "caution",
+     "chapter",
+     "claim",
+     "detail",
+     "domain",
+     "grade",
+     "id",
+     "refs"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Claim identifier, C01 onwards. Cited in text as [#C01].",
+      "pattern": "^C[0-9]{2,}$"
+     },
+     "domain": {
+      "type": "string",
+      "description": "Topic group (Ecology and limits, Physics of freezing, Cryoprotectants, ...)."
+     },
+     "grade": {
+      "type": "string",
+      "description": "established · supported · contested · unverified · open (see the methods page).",
+      "enum": [
+       "established",
+       "supported",
+       "contested",
+       "unverified",
+       "open"
+      ]
+     },
+     "claim": {
+      "type": "string",
+      "description": "The claim, worded no more strongly than its sources allow."
+     },
+     "detail": {
+      "type": "string",
+      "description": "The numbers and conditions behind the claim, as the sources report them."
+     },
+     "refs": {
+      "type": "array",
+      "description": "Identifiers of the sources: P (literature), D (datasets), F (federal projects), L (labs), S (space), CS (citizen science)."
+     },
+     "chapter": {
+      "type": "integer",
+      "description": "Textbook chapter number that teaches the claim."
+     },
+     "caution": {
+      "type": "string",
+      "description": "What a reader must know before repeating the claim."
+     },
+     "history": {
+      "type": "array",
+      "description": "Every amendment: date, who, and the grade or wording it replaced."
+     }
+    }
+   }
+  }
+ }
+}

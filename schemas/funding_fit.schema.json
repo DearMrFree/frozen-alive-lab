@@ -1,0 +1,37 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/funding_fit.schema.json",
+ "title": "funding_fit",
+ "description": "Which funding mechanisms fit which study. A fit is a suggestion, not an eligibility ruling: read each solicitation.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "mechanisms",
+     "study"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "study": {
+      "type": "string"
+     },
+     "mechanisms": {
+      "type": "array"
+     }
+    }
+   }
+  }
+ }
+}

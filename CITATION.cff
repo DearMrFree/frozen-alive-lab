@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this corpus, its grades, models or corrections, please cite it as below. Cite the primary sources for the findings themselves."
+title: "Frozen Alive Lab: an open evidence ledger, textbook and virtual laboratory on wood frog freeze tolerance and organ biostasis"
+type: dataset
+authors:
+  - family-names: Cheteni
+    given-names: Freedom
+    orcid: "https://orcid.org/0009-0006-3507-0094"
+    affiliation: "research.university"
+  - family-names: Nasir
+    given-names: Waqas
+    affiliation: "research.university"
+url: "https://space.research.university"
+repository-code: "https://github.com/DearMrFree/frozen-alive-lab"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-28"
+keywords:
+  - wood frog
+  - Lithobates sylvaticus
+  - Boreorana sylvatica
+  - freeze tolerance
+  - cryobiology
+  - organ preservation
+  - biostasis
+  - evidence synthesis
+  - citizen science

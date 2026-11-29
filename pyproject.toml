@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frozen-alive-lab"
+version = "1.0.0"
+description = "Evidence ledger, models and virtual laboratory for wood frog freeze tolerance and organ biostasis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT (code); CC BY 4.0 (data and text)"}
+authors = [{name = "Freedom Cheteni"}, {name = "Waqas Nasir"}]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "markdown>=3.5", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+server = ["fastapi>=0.110", "uvicorn>=0.29"]
+engines = ["pandas>=2.0"]
+pdf = ["pypdf>=4.0", "websocket-client>=1.7"]
+notebooks = ["pandas>=2.0", "jupyter", "nbconvert", "ipykernel"]
+dev = ["pytest>=7", "jsonschema>=4"]
+radar = ["anthropic>=0.40"]
+
+[project.urls]
+Homepage = "https://space.research.university"
+Repository = "https://github.com/DearMrFree/frozen-alive-lab"
+
+[tool.setuptools]
+packages = ["labcore"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

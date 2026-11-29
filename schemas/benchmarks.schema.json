@@ -1,0 +1,64 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://space.research.university/schemas/benchmarks.schema.json",
+ "title": "benchmarks",
+ "description": "Published preservation records (validation targets). Durations in hours as reported.",
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "hours",
+     "id",
+     "label",
+     "method",
+     "outcome",
+     "ref",
+     "system",
+     "temp_c",
+     "verified"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "system": {
+      "type": "string"
+     },
+     "method": {
+      "type": "string"
+     },
+     "temp_c": {
+      "type": [
+       "null",
+       "number"
+      ]
+     },
+     "hours": {
+      "type": "integer"
+     },
+     "outcome": {
+      "type": "string"
+     },
+     "ref": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Who does the work. Founders are people; the AI systems are listed with what each is and is not permitted to do."
+ },
+ "items": [
+  {
+   "id": "PE1",
+   "kind": "founder",
+   "name": "Dr. Freedom Cheteni",
+   "role": "Co-founder · neuroscience, molecular biology and translation",
+   "bio": "A neuroscientist with a master's degree in molecular biology and public health. Worked on amyotrophic lateral sclerosis (ALS) with Dr. John Ravits at the Benaroya Research Institute at Virginia Mason Medical Center in Seattle, and holds a collection of human brain samples with protocols in hand. Founder and superintendent of The VR School and a participant in Stanford Moonshots since its inception. Brings the brain, the human tissue and the institution-building.",
+   "links": [
+    [
+     "LinkedIn",
+     "https://www.linkedin.com/in/superintendents/"
+    ]
+   ],
+   "focus": [
+    "RP3",
+    "RP4"
+   ]
+  },
+  {
+   "id": "PE2",
+   "kind": "founder",
+   "name": "Waqas “Qas” Nasir",
+   "role": "Co-founder · wood frog biochemistry, hardware and systems",
+   "bio": "A hardware engineer who studied at NYU and worked at Boeing. Has studied the wood frog's biochemical pathways for years, read the primary literature and collected field samples, and brought the animal to the founding conversation at Hacker Dojo. Brings the frog, the instruments and the engineering of custom lab hardware.",
+   "links": [],
+   "focus": [
+    "RP1",
+    "RP2",
+    "RP5"
+   ]
+  },
+  {
+   "id": "AI1",
+   "kind": "ai",
+   "name": "Claude",
+   "role": "Research editor and corpus maintainer (Anthropic)",
+   "bio": "Built and maintains the corpus, the evidence ledger, the textbook, this site and the verification log, working with the founders in conversation. Runs live database checks and publishes corrections.",
+   "may": [
+    "Search, read, compute and draft",
+    "Propose grades and corrections with sources",
+    "Run live database queries and record them"
+   ],
+   "may_not": [
+    "Mark a paper Verified without the primary text",
+    "Change a grade without recording the previous one",
+    "Output survival or viability estimates"
+   ]
+  },
+  {
+   "id": "AI2",
+   "kind": "ai",
+   "name": "Claude Science",
+   "role": "Computational workbench (runs on the founders' machine)",
+   "bio": "Retrieved the genome, protein and sequence-archive records live, corrected a wrong gene accession, built the Stefan + Kedem-Katchalsky freezing engine and ran the first protocol comparison.",
+   "may": [
+    "Query NCBI, UniProt, AlphaFold and other scientific databases",
+    "Build and run simulation engines",
+    "Write reproducible code and outputs"
+   ],
+   "may_not": [
+    "Treat compendium numbers as primary data",
+    "Publish to the site without review"
+   ]
+  },
+  {
+   "id": "AI3",
+   "kind": "ai",
+   "name": "Research radar",
+   "role": "Daily literature and funding sweep (GitHub Actions)",
+   "bio": "Searches the literature every day under all three names of the species, scores what it finds against the corpus and opens a proposal for a human to read.",
+   "may": [
+    "Search and score",
+    "Open an issue with candidates"
+   ],
+   "may_not": [
+    "Regrade a claim",
+    "Add a paper as Verified",
+    "Change a measured parameter"
+   ]
+  },
+  {
+   "id": "AI4",
+   "kind": "ai",
+   "name": "Independent verifier",
+   "role": "Research agent with no access to the drafts",
+   "bio": "Graded every claim against primary sources without seeing the book's grades, so the ledger is not grading its own work. Its first pass, on 28 November 2026, led to fourteen regradings and ten rewordings; where it was wrong, the log says so.",
+   "may": [
+    "Grade claims independently",
+    "Report disagreements"
+   ],
+   "may_not": [
+    "Edit the ledger directly"
+   ]
+  }
+ ]
+}

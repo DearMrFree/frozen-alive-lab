@@ -1,0 +1,65 @@
+name: Daily research radar
+
+on:
+  schedule:
+    # 06:12 UTC daily — an odd minute, to stay off the hour with everyone else
+    - cron: "12 6 * * *"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Days to look back"
+        default: "7"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Sweep the literature
+        run: python scripts/radar.py --since "${{ github.event.inputs.since || 7 }}"
+
+      - name: Re-run the live database checks
+        run: python scripts/live_checks.py || true
+
+      - name: Write the proposal
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/propose.py --github
+
+      - name: Commit the sweep
+        run: |
+          git config user.name  "research-radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add data/radar data/live_checks content/updates
+          if git diff --cached --quiet; then
+            echo "nothing new today"
+          else
+            git commit -m "radar: sweep for $(date -u +%F)"
+            git push
+          fi
+
+      - name: Open an issue if anything looks relevant
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s radar-issue.md ] && grep -q "Bearing on existing claims" radar-issue.md; then
+            gh label create radar --color 6a4fb0 --description "Daily research radar" 2>/dev/null || true
+            gh issue create \
+              --title "Radar: candidates for review, $(date -u +%F)" \
+              --body-file radar-issue.md \
+              --label "radar"
+          else
+            echo "no findings that touch a claim; no issue opened"
+          fi

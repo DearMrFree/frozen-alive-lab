@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "updated": "2026-11-28"
+ },
+ "items": [
+  {
+   "id": "S01",
+   "item": "Torpor Inducing Transfer Habitat for Human Stasis to Mars (NIAC Phase I & II)",
+   "who": "John Bradford, SpaceWorks Enterprises; NASA NIAC",
+   "year": "2013–2016",
+   "what": "Crew held in torpor via therapeutic hypothermia to cut habitat mass; explicitly avoids cryogenic freezing.",
+   "relevance": "Shows the human pathway is torpor, not freezing; wood frog lessons apply to hypometabolism and ischemia tolerance, not whole-body freezing of people.",
+   "verified": "Verified",
+   "source": "https://ntrs.nasa.gov/citations/20180008683"
+  },
+  {
+   "id": "S02",
+   "item": "ESA human hibernation mission study (Concurrent Design Facility)",
+   "who": "ESA SciSpacE; LMU Munich; Goethe Univ. Frankfurt",
+   "year": "2019",
+   "what": "Hibernating crew could cut spacecraft mass by about a third on a 5-year Mars mission; bears proposed as the model.",
+   "relevance": "Frames the 'space biostasis' chapter; frogs named as natural examples but not the model.",
+   "verified": "Verified",
+   "source": "https://esa.int/Enabling_Support/Space_Engineering_Technology/Hibernating_astronauts_would_need_smaller_spacecraft"
+  },
+  {
+   "id": "S03",
+   "item": "Torpor and radiation protection in rats",
+   "who": "ESA SciSpacE + Advanced Concepts Team, with Japan",
+   "year": "2020s",
+   "what": "Synthetic torpor protected liver and testes from photon radiation and had protective effects after heavy-ion radiation.",
+   "relevance": "Deep-space radiation is a key risk; links hypometabolism (and the frog's ROS defenses) to radioprotection questions.",
+   "verified": "Verified",
+   "source": "https://youbenefit.spaceflight.esa.int/research-on-hibernation-for-space-travel-used-in-medical-environment"
+  },
+  {
+   "id": "S04",
+   "item": "Hibernation-inducing drug in Arctic ground squirrels (NASA Space Grant)",
+   "who": "Kelly Drew, UAF",
+   "year": "2023",
+   "what": "NASA-supported study of a drug that induces hibernation; squirrels retain muscle and bone during months of torpor.",
+   "relevance": "Closest NASA-funded natural-biostasis model; pair with UAF's wood frog field work (Larson, Barnes).",
+   "verified": "Verified",
+   "source": "https://www.nasa.gov/humans-in-space/could-nasas-studies-on-hibernating-squirrels-help-astronauts/"
+  },
+  {
+   "id": "S05",
+   "item": "Radiation sensitivity of hibernating vs active ground squirrels",
+   "who": "Barr & Musacchia, Radiation Research",
+   "year": "1969",
+   "what": "Classic comparison of squirrels irradiated in torpor vs while active.",
+   "relevance": "Historical basis for the torpor–radioprotection idea.",
+   "verified": "Partly verified",
+   "source": "https://www.nationalacademies.org/cdn/materials/9fba0bea-5c9e-4669-97fb-545cb8459cd2"
+  },
+  {
+   "id": "S06",
+   "item": "ISS-grown liver tissue + isochoric supercooling for return to Earth",
+   "who": "Tammy Chang (UCSF) with Rubinsky; NSF PFI-RP 2234490; Space Tango",
+   "year": "2023–2027",
+   "what": "'Tissue Orb' bioreactor grows iPSC liver tissue in microgravity; isochoric supercooling being developed to bring it back.",
+   "relevance": "The only active federal project found that links subzero preservation and spaceflight.",
+   "verified": "Verified",
+   "source": "https://www.news-medical.net/news/20241018/Transformative-tissue-engineering-research-in-space.aspx"
+  },
+  {
+   "id": "S07",
+   "item": "MVP Cell-03: cryopreserved heart cells flown to the ISS",
+   "who": "NASA / Emory",
+   "year": "2020",
+   "what": "Heart precursor cells frozen at −80 °C, flown, thawed and cultured into beating cells; returned after 22 days.",
+   "relevance": "Proof that biopreservation already enables space biology logistics.",
+   "verified": "Verified",
+   "source": "https://emorymedicinemagazine.emory.edu/issues/2021/summer/the-bare-bones/heart-cells-in-space/index.html"
+  },
+  {
+   "id": "S08",
+   "item": "Lunar Biorepository proposal",
+   "who": "Astrobiology perspective (Sage journal)",
+   "year": "2026",
+   "what": "Cryogenic biorepository in permanently shadowed lunar craters; framed as an astrobiology capability.",
+   "relevance": "A long-horizon home for 'organ/tissue banking' ideas in the book's final chapter.",
+   "verified": "Verified",
+   "source": "https://journals.sagepub.com/doi/10.1177/21680256261468245"
+  },
+  {
+   "id": "S09",
+   "item": "Biopreservation Beyond the Biosphere: ELSI of suspended animation in space",
+   "who": "Roel Feys (UMN Consortium on Law and Values)",
+   "year": "2024",
+   "what": "Ethical, legal and social issues of suspended animation for space exploration.",
+   "relevance": "Ethics section for the book and the venture.",
+   "verified": "Verified",
+   "source": "https://consortium-d9.prd.umn.edu/sites/consortium.umn.edu/files/2025-01/biopreservation-beyond-the-biosphere-exploring-the-ethical-legal-and-social-implications-of-suspended-animation-in-space.pdf"
+  },
+  {
+   "id": "S10",
+   "item": "Frog Embryology Experiment, Spacelab-J (STS-47)",
+   "who": "NASA Ames / NASDA",
+   "year": "1992",
+   "what": "Xenopus females ovulated in orbit; eggs fertilized in space developed into nearly normal larvae.",
+   "relevance": "Amphibians have flown; no wood frog has (none found).",
+   "verified": "Verified",
+   "source": "https://ntrs.nasa.gov/api/citations/19970010269/downloads/19970010269.pdf"
+  },
+  {
+   "id": "S11",
+   "item": "Dried yeast biosensors for deep-space radiation",
+   "who": "NASA (PMC10254977)",
+   "year": "2023",
+   "what": "Yeast air-dried in trehalose kept viability best when stored dry and cold; sensitive to low deep-space radiation doses.",
+   "relevance": "Contrast case: anhydrobiosis vs freeze tolerance for deep-space biology payloads.",
+   "verified": "Verified",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10254977"
+  },
+  {
+   "id": "S12",
+   "item": "NASA Open Science Data Repository (GeneLab, ALSDA, NBISC)",
+   "who": "NASA Ames",
+   "year": "Ongoing",
+   "what": "AI-ready omics, physiology and telemetry from spaceflight and analog experiments; on AWS Open Data.",
+   "relevance": "Data source for the virtual lab's space module (radiation, microgravity responses).",
+   "verified": "Verified",
+   "source": "https://science.nasa.gov/biological-physical/data/osdr"
+  },
+  {
+   "id": "S13",
+   "item": "Until Labs' long-term goal",
+   "who": "Laura Deming, Hunter Davis",
+   "year": "2024–2025",
+   "what": "Whole-body reversible cryopreservation; Deming compares it to space-movie hibernation pods.",
+   "relevance": "Commercial bet on cryo-biostasis; contrast with torpor approaches.",
+   "verified": "Verified",
+   "source": "https://longevity.technology/news/cradle-emerges-with-48m-to-build-reversible-cryonics-technology/"
+  },
+  {
+   "id": "S14",
+   "item": "Gap",
+   "who": "—",
+   "year": "—",
+   "what": "No study found that flew wood frogs or tested their freeze tolerance in microgravity or deep-space radiation.",
+   "relevance": "A genuine first: e.g., frozen wood frog tissue or cells on a radiation/microgravity payload.",
+   "verified": "Gap (none found)",
+   "source": ""
+  }
+ ]
+}

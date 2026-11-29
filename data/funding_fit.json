@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "updated": "2026-11-28",
+  "note": "Which funding mechanisms fit which study. A fit is a suggestion, not an eligibility ruling: read each solicitation."
+ },
+ "mechanisms": [
+  {
+   "id": "M1",
+   "name": "NSF SBIR/STTR Phase I",
+   "note": "US for-profit small business; check that the programme is currently authorised before applying.",
+   "short": "NSF SBIR/STTR"
+  },
+  {
+   "id": "M2",
+   "name": "NIH SBIR/STTR (NIDDK, NHLBI, NIAID)",
+   "note": "Precedent: Sylvatica Biotech, X-Therma and Expanse Bio hold active Phase II awards in subzero preservation (F29–F32).",
+   "short": "NIH SBIR/STTR"
+  },
+  {
+   "id": "M3",
+   "name": "NIH R21 or R01 with an academic partner",
+   "note": "Exploratory or research grants through an eligible institution.",
+   "short": "NIH R21/R01 (partner)"
+  },
+  {
+   "id": "M4",
+   "name": "NSF Integrative Organismal Systems, with an academic partner",
+   "note": "Precedent: Costanzo's IOS award (2010–2015) funded the Alaska physiology.",
+   "short": "NSF IOS (partner)"
+  },
+  {
+   "id": "M5",
+   "name": "ATP-Bio partnership",
+   "note": "NSF Engineering Research Center funded to 31 Aug 2030; has industry and education partners.",
+   "short": "ATP-Bio"
+  },
+  {
+   "id": "M6",
+   "name": "ISS National Laboratory / NASA Space Biology",
+   "note": "Flight opportunities by solicitation.",
+   "short": "ISS NL / NASA"
+  },
+  {
+   "id": "M7",
+   "name": "ARPA-H programmes and open BAAs",
+   "note": "Biostabilisation and organ-access programmes are active (FP02–FP06).",
+   "short": "ARPA-H"
+  },
+  {
+   "id": "M8",
+   "name": "Foundations and private capital",
+   "note": "Investor appetite is visible: Until Labs raised a $58M Series A in 2025 (company release).",
+   "short": "Foundations, private"
+  },
+  {
+   "id": "M9",
+   "name": "Broader-impacts and informal science education",
+   "note": "The citizen-science arm fits the broader-impacts criteria of any NSF award.",
+   "short": "Broader impacts"
+  }
+ ],
+ "items": [
+  {
+   "id": "ST01",
+   "study": "ST01",
+   "mechanisms": [
+    "M4",
+    "M3",
+    "M1"
+   ]
+  },
+  {
+   "id": "ST02",
+   "study": "ST02",
+   "mechanisms": [
+    "M3",
+    "M4",
+    "M5"
+   ]
+  },
+  {
+   "id": "ST03",
+   "study": "ST03",
+   "mechanisms": [
+    "M3",
+    "M4"
+   ]
+  },
+  {
+   "id": "ST04",
+   "study": "ST04",
+   "mechanisms": [
+    "M3",
+    "M4"
+   ]
+  },
+  {
+   "id": "ST05",
+   "study": "ST05",
+   "mechanisms": [
+    "M3"
+   ]
+  },
+  {
+   "id": "ST06",
+   "study": "ST06",
+   "mechanisms": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  {
+   "id": "ST07",
+   "study": "ST07",
+   "mechanisms": [
+    "M2",
+    "M3",
+    "M5"
+   ]
+  },
+  {
+   "id": "ST08",
+   "study": "ST08",
+   "mechanisms": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "id": "ST09",
+   "study": "ST09",
+   "mechanisms": [
+    "M9",
+    "M4"
+   ]
+  },
+  {
+   "id": "ST10",
+   "study": "ST10",
+   "mechanisms": [
+    "M6"
+   ]
+  },
+  {
+   "id": "ST11",
+   "study": "ST11",
+   "mechanisms": [
+    "M3",
+    "M4"
+   ]
+  },
+  {
+   "id": "ST12",
+   "study": "ST12",
+   "mechanisms": [
+    "M1",
+    "M3"
+   ]
+  }
+ ]
+}
