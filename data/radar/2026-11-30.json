@@ -1,0 +1,359 @@
+{
+ "date": "2026-11-30",
+ "since": "2026-11-23",
+ "queries": [
+  "\"Rana sylvatica\" OR \"Lithobates sylvaticus\" OR \"Boreorana sylvatica\"",
+  "\"freeze tolerance\" AND (frog OR amphibian OR vertebrate)",
+  "\"ice recrystallization inhibition\" OR \"antifreeze protein\" AND cryopreservation",
+  "\"organ preservation\" AND (supercooling OR \"partial freezing\" OR vitrification)",
+  "biostasis OR \"synthetic torpor\" OR \"induced hibernation\"",
+  "(hibernation OR torpor OR cryopreservation) AND (spaceflight OR microgravity)"
+ ],
+ "funding": {
+  "nsf": [
+   {
+    "award": "2438615",
+    "title": "CAREER: Investigating Host Response in the Pathogenesis of FV3 (Ranavirus sp) in Wood Frogs, Rana sylvatica (Lithobates sylvaticus)",
+    "pi": "Maria Forzan",
+    "org": "University of Wyoming",
+    "ends": "06/30/2028",
+    "amount": "1016399",
+    "new": true,
+    "query": "\"Rana sylvatica\""
+   },
+   {
+    "award": "2540890",
+    "title": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "05/31/2031",
+    "amount": "548298",
+    "new": false,
+    "query": "\"organ preservation\""
+   },
+   {
+    "award": "2346842",
+    "title": "ERI: Single-mode Electromagnetic Resonance (SMER) Heating for the Ultrafast and Uniform Rewarming of Cryopreserved Organs",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "04/30/2027",
+    "amount": "199867",
+    "new": true,
+    "query": "\"organ preservation\""
+   },
+   {
+    "award": "2540890",
+    "title": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "05/31/2031",
+    "amount": "548298",
+    "new": false,
+    "query": "vitrification organ"
+   },
+   {
+    "award": "2540890",
+    "title": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "05/31/2031",
+    "amount": "548298",
+    "new": false,
+    "query": "supercooling organ"
+   }
+  ],
+  "nih": [
+   {
+    "award": "5R01DK117425-08",
+    "title": "Organ banking for transplant--kidney cryopreservation by vitrification and novel nanowarming technology",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2027-03-31",
+    "amount": 654121,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R44AI186974-04",
+    "title": "Neonatal and Young Pediatric Kidney Preservation through Nanowarming and Vitrification",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger; Alison Y Ting; Bradley P Weegman",
+    "org": "EXPANSE BIO LLC",
+    "ends": "2027-06-30",
+    "amount": 983076,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5P20GM121342-09",
+    "title": "Ice-free Cryopreservation with Nanowarming for Banking of Viable Meniscal Transplants",
+    "pi": "Shangping  Wang",
+    "org": "CLEMSON UNIVERSITY",
+    "ends": "2028-07-31",
+    "amount": 216571,
+    "new": true,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R01DK132211-04",
+    "title": "Cryopreservation and nanowarming enables whole liver banking for transplantation, cell therapy and biomedical research",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2027-01-31",
+    "amount": 662830,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R44DK136457-03",
+    "title": "Enhanced supercooling for extending non-freezing preservation in preclinical porcine and human donor livers",
+    "pi": "Anthony  Consiglio; MICHAEL John TAYLOR",
+    "org": "SYLVATICA BIOTECH, INC.",
+    "ends": "2027-06-30",
+    "amount": 972116,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "1R61HL185592-01",
+    "title": "Translation of vitrified partial heart transplants from piglets to humans for cryogenic banking",
+    "pi": "Kelvin G.M. Brockbank; Taufiek Konrad Rajab",
+    "org": "KGB ASSOCIATES, INC",
+    "ends": "2027-05-31",
+    "amount": 441905,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R01DK136805-03",
+    "title": "Developing pressure-modulated means for high-subzero liver preservation",
+    "pi": "YOED  RABIN",
+    "org": "CARNEGIE-MELLON UNIVERSITY",
+    "ends": "2028-04-30",
+    "amount": 327091,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "1K99HL185895-01",
+    "title": "Engineering Lung Cryopreservation: From Precision-Cut Slices to Whole-Organ Transplantation",
+    "pi": "Zonghu  Han",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2028-04-30",
+    "amount": 88948,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "2R01HL157803-06A1",
+    "title": "High subzero heart preservation: from zebrafish to mammals",
+    "pi": "Shannon Noella Tessier",
+    "org": "MASSACHUSETTS GENERAL HOSPITAL",
+    "ends": "2030-05-31",
+    "amount": 654910,
+    "new": true,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   }
+  ],
+  "errors": [],
+  "frog_awards": [
+   {
+    "award": "2438615",
+    "title": "CAREER: Investigating Host Response in the Pathogenesis of FV3 (Ranavirus sp) in Wood Frogs, Rana sylvatica (Lithobates sylvaticus)",
+    "pi": "Maria Forzan",
+    "org": "University of Wyoming",
+    "ends": "06/30/2028",
+    "amount": "1016399",
+    "new": true,
+    "query": "\"Rana sylvatica\""
+   }
+  ]
+ },
+ "scanned": 26,
+ "kept": 9,
+ "errors": [],
+ "findings": [
+  {
+   "source": "openalex",
+   "title": "Occurrence Download",
+   "authors": "GBIF.org User",
+   "venue": "Global Biodiversity Information Facility",
+   "year": 2026,
+   "date": "2026-11-23",
+   "doi": "10.15468/dl.zvnytj",
+   "pmid": "",
+   "abstract": "A dataset containing 5 species occurrences available in GBIF matching the query: { \"and\" : [ \"Country is United States of America\", \"StateProvince is Maine\", \"TaxonKey is Lithobates sylvaticus\", \"HasCoordinate is true\", \"EventDate is greater than or equal to 2026-11-08\", \"EventDate is less than or equal to 2026-11-22\", { \"or\" : [ \"BasisOfRecord is Human Observation\", \"BasisOfRecord is Observation\", \"BasisOfRecord is Specimen\" ] } ] } The dataset includes 5 records from 1 constituent datasets; see https://api.gbif.org/v1/occurrence/download/0008324-261118162104854/datasets/export for details. Data from some individual datasets included in this download may be licensed under less restrictive terms.",
+   "url": "https://doi.org/10.15468/dl.zvnytj",
+   "query": "animal",
+   "score": 10,
+   "reasons": [
+    "names the species"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "openalex",
+   "title": "Occurrence Download",
+   "authors": "GBIF.org User",
+   "venue": "Global Biodiversity Information Facility",
+   "year": 2026,
+   "date": "2026-11-24",
+   "doi": "10.15468/dl.2zjp4z",
+   "pmid": "",
+   "abstract": "A dataset containing 97374 species occurrences available in GBIF matching the query: { \"and\" : [\"TaxonKey is Lithobates sylvaticus\", \"HasCoordinate is true\", \"DecimalLatitude is greater than or equal to 27.150000000000954\", \"DecimalLatitude is less than or equal to 78.55000000000065\"] } The dataset includes 97374 records from 79 constituent datasets; see https://api.gbif.org/v1/occurrence/download/0013540-261118162104854/datasets/export for details. Data from some individual datasets included in this download may be licensed under less restrictive terms.",
+   "url": "https://doi.org/10.15468/dl.2zjp4z",
+   "query": "animal",
+   "score": 10,
+   "reasons": [
+    "names the species"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "openalex",
+   "title": "STUDIES OF CENTRAL REPEATED AND C TERMINAL DOMAINS OF ICE NUCLEATION PROTEIN (INP): UNDERLYING ICE NUCLEATION MECHANISM AND POTENTIAL APPLICATIONS",
+   "authors": "Li Zhang",
+   "venue": "Rutgers University Community Repository (Rutgers University)",
+   "year": 2026,
+   "date": "2026-11-24",
+   "doi": "10.7282/t3-jw8w-gw89",
+   "pmid": "",
+   "abstract": "Ice nucleation proteins (INPs) are natural ice nucleators that increase the supercooling point of liquid to promote ice formation at high subzero temperatures. Its ice nucleation mechanism remains controversial due to the lack of detailed structural information. The central repeated domains were originally hypothesized as templates to bind with water and align it into an ordered structure for solidification and are the critical domains responsible for ice nucleation. However, the recombinant truncated proteins with different lengths of central repeated domains show minimum ice nucleation activity. With the addition of the C terminal, the recombinant proteins containing truncated central repeated domains could promote ice nucleation at higher temperatures, and longer central repeated domains lead to higher ice nucleation temperatures. The study shows that the C terminal is required to ensure the ice nucleation activity of the ice nucleation protein. The wild-type ice nucleation protein (INP) has been expressed in E. coli and the expression conditions have been optimized to ensure the activity of the heterogenous expressed INP. The newly constructed ice nucleation bacteria (INB) have",
+   "url": "https://doi.org/10.7282/t3-jw8w-gw89",
+   "query": "cryoprotectant",
+   "score": 8,
+   "reasons": [
+    "ice nucleation",
+    "supercooling"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "openalex",
+   "title": "A review on cryoprotective and antioxidant effects of marine collagen peptides in muscle foods: ice recrystallization inhibition and free radical scavenging",
+   "authors": "Tingting Zhang, Xia Xiufang, Shi Wen",
+   "venue": "Trends in Food Science & Technology",
+   "year": 2026,
+   "date": "2026-11-25",
+   "doi": "10.1016/j.tifs.2026.106259",
+   "pmid": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.tifs.2026.106259",
+   "query": "cryoprotectant",
+   "score": 8,
+   "reasons": [
+    "cryoprotectants",
+    "ice recrystallisation"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "europepmc",
+   "title": "Aldehyde and Non-Aldehyde Methods of Biostasis: A Review",
+   "authors": "McKenzie AT.",
+   "venue": "Preprints.org",
+   "year": "2026",
+   "date": "2026-11-26",
+   "doi": "10.20944/preprints202611.2801.v1",
+   "pmid": "",
+   "abstract": "Biostasis refers to the long-term preservation of humans or other animals with the goal of eventual revival. Although reversible suspended animation is a research goal that motivates many people, this is not currently possible for humans or other mammals, so the possibility of eventual revival is speculative. Two major approaches have been proposed: aldehyde methods, which stabilize tissue through crosslinking-based fixation (and may also involve low temperature storage), and non-aldehyde methods, which rely on low-temperature storage, and generally also aim to use cryoprotective agents. In this narrative review, we trace the historical development of these approaches and evaluate the major arguments for each. Historically, non-aldehyde cryopreservation was favored largely because certain cells, tissues, and small organisms had been found to recover biological function once rewarmed. However, the recovery of certain biological functions after cryopreservation does not necessarily imply the preservation of the information necessary for survival, such as long-term memories and other psychological properties crucial to personal identity. Conversely, aldehyde methods have been shown to",
+   "url": "https://doi.org/10.20944/preprints202611.2801.v1",
+   "query": "biostasis",
+   "score": 8,
+   "reasons": [
+    "biostasis",
+    "cryoprotectants"
+   ],
+   "signal": null,
+   "touches_claims": [
+    "C24"
+   ]
+  },
+  {
+   "source": "openalex",
+   "title": "DUAL-FUNCTION SMALL MOLECULE CARBOHYDRATES DEMONSTRATE ICE NUCLEATION AND ICE RECRYSTALLIZATION INHIBITION CONTROL",
+   "authors": "Victoria E. Siltamäki, Ellyssa M. Walsh, Marcus F. Diamante, Robert N. Ben",
+   "venue": "Cryobiology",
+   "year": 2026,
+   "date": "2026-11-28",
+   "doi": "10.1016/j.cryobiol.2026.105790",
+   "pmid": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cryobiol.2026.105790",
+   "query": "cryoprotectant",
+   "score": 8,
+   "reasons": [
+    "ice nucleation",
+    "ice recrystallisation"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "openalex",
+   "title": "Buying days, not merely hours: Isochoric supercooling and the next frontier of kidney preservation",
+   "authors": "Junqi Zhang, Huan Tang, Min Gu, Zeping Gui, Hongdi Cao, Zijie Wang",
+   "venue": "The Innovation Medicine",
+   "year": 2027,
+   "date": "2027-01-01",
+   "doi": "10.59717/j.xinn-med.2027.100284",
+   "pmid": "",
+   "abstract": "",
+   "url": "https://doi.org/10.59717/j.xinn-med.2027.100284",
+   "query": "organ-preservation",
+   "score": 8,
+   "reasons": [
+    "isochoric",
+    "supercooling"
+   ],
+   "signal": null,
+   "touches_claims": []
+  },
+  {
+   "source": "openalex",
+   "title": "Techniques for Oocyte Cryopreservation in Sheep: Challenges and Opportunities for Improvement. A Comprehensive Review",
+   "authors": "Ngelekanyo Elaine Makhado, Ayanda Maqhashu, Masindi Lottus Mphaphathi",
+   "venue": "Reproduction in Domestic Animals",
+   "year": 2026,
+   "date": "2026-11-27",
+   "doi": "10.1111/rda.70352",
+   "pmid": "",
+   "abstract": "Oocyte cryopreservation is essential for preserving the genetic resources of valuable individuals and endangered sheep breeds through genome banking. The primary techniques used for sheep oocyte cryopreservation include conventional slow freezing and vitrification. Vitrification offers advantages over slow freezing by minimising ice crystal formation through rapid cooling. However, its effectiveness in sheep is constrained by cryoprotectant toxicity, osmotic stress, and the susceptibility of ovine oocytes to chilling injury and oxidative stress. Compared with cattle, sheep oocytes exhibit lower developmental competence following cryopreservation, with cleavage rates after vitrification of 12%-25% in sheep compared with 26%-30% in cattle. This reduced developmental competence is associated with the high cytoplasmic lipid content and complex subcellular structure of sheep oocytes, which increase their susceptibility to cryoinjury. Recent advances, including optimising cryoprotectant concentrations and using minimum-volume vitrification devices, offer promising strategies to improve post-warming survival and developmental competence. Therefore, this review examines the challenges asso",
+   "url": "https://doi.org/10.1111/rda.70352",
+   "query": "cryoprotectant",
+   "score": 7,
+   "reasons": [
+    "cryoprotectants",
+    "vitrification"
+   ],
+   "signal": null,
+   "touches_claims": [
+    "C24"
+   ]
+  },
+  {
+   "source": "openalex",
+   "title": "MULTITHERMIC CRYOPROTECTANT PERFUSION FOR ORGAN VITRIFICATION",
+   "authors": "韩宗虎 Han Zonghu, Casey Kraft, Srivasupradha Ramesh, Michael L. Etheridge, Erik B. Finger, John C. Bischof",
+   "venue": "Cryobiology",
+   "year": 2026,
+   "date": "2026-11-28",
+   "doi": "10.1016/j.cryobiol.2026.105775",
+   "pmid": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cryobiol.2026.105775",
+   "query": "organ-preservation",
+   "score": 7,
+   "reasons": [
+    "cryoprotectants",
+    "vitrification"
+   ],
+   "signal": null,
+   "touches_claims": []
+  }
+ ],
+ "note": "Candidates only. Nothing here has been read, verified or accepted into the corpus. A human decides what, if anything, changes."
+}
