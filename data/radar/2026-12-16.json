@@ -40,16 +40,6 @@
     "amount": "199867",
     "new": true,
     "query": "\"organ preservation\""
-   },
-   {
-    "award": "2540890",
-    "title": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
-    "pi": "Zhiquan Shu",
-    "org": "University of Washington",
-    "ends": "05/31/2031",
-    "amount": "548298",
-    "new": false,
-    "query": "supercooling organ"
    }
   ],
   "nih": [
@@ -158,11 +148,36 @@
    }
   ]
  },
- "scanned": 25,
- "kept": 0,
+ "scanned": 27,
+ "kept": 1,
  "errors": [
+  "europepmc: The read operation timed out",
   "europepmc: The read operation timed out"
  ],
- "findings": [],
+ "findings": [
+  {
+   "source": "openalex",
+   "title": "Ulvan as an emerging cryoprotectant in frozen food systems: Molecular mechanisms and translational challenges",
+   "authors": "Darmawan, Andi Fadiah Ainani, Widya Nur Habiba, Soumya Majumder, Eng‐Keng Seow, Shih-Chen Shi",
+   "venue": "Journal of Agriculture and Food Research",
+   "year": 2026,
+   "date": "2026-12-12",
+   "doi": "10.1016/j.jafr.2026.103504",
+   "pmid": "",
+   "abstract": "Freezing remains an irreplaceable method for preserving high-protein foods; however, ice crystal formation and recrystallization continue to compromise product quality during storage. Conventional cryoprotectants, including sugars, polyols, phosphates, and synthetic polymers, remain effective but are increasingly constrained by sensory issues, caloric load, dosage limitations, and clean-label requirements. This review aims to critically evaluate ulvan, a sulfated polysaccharide from Ulva spp. that thrives in green waters, as a sustainable non-protein cryoprotectant for frozen food systems, with a particular emphasis on the extraction-structure-function relationship, bioactive properties, and mechanisms relevant to frozen food stabilization. Recent evidence indicates that the composition and sulfation of ulvan are significantly influenced by algal species, growth conditions, season, and extraction strategies, which in turn determine molecular weight, sulfate retention, rheology, and gel-forming behavior. Functionally, ulvan’s hydroxyl, carboxyl, and sulfate groups promote hydration, water retention, and viscoelastic network formation, including ion-mediated crosslinking, thereby sta",
+   "url": "https://doi.org/10.1016/j.jafr.2026.103504",
+   "query": "cryoprotectant",
+   "score": 8,
+   "reasons": [
+    "cryoprotectants",
+    "ice recrystallisation"
+   ],
+   "signal": null,
+   "touches_claims": [
+    "C06",
+    "C14"
+   ]
+  }
+ ],
  "note": "Candidates only. Nothing here has been read, verified or accepted into the corpus. A human decides what, if anything, changes."
 }
