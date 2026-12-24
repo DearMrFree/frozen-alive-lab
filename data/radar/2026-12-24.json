@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-24",
+ "since": "2026-12-17",
+ "queries": [
+  "\"Rana sylvatica\" OR \"Lithobates sylvaticus\" OR \"Boreorana sylvatica\"",
+  "\"freeze tolerance\" AND (frog OR amphibian OR vertebrate)",
+  "\"ice recrystallization inhibition\" OR \"antifreeze protein\" AND cryopreservation",
+  "\"organ preservation\" AND (supercooling OR \"partial freezing\" OR vitrification)",
+  "biostasis OR \"synthetic torpor\" OR \"induced hibernation\"",
+  "(hibernation OR torpor OR cryopreservation) AND (spaceflight OR microgravity)"
+ ],
+ "funding": {
+  "nsf": [
+   {
+    "award": "2438615",
+    "title": "CAREER: Investigating Host Response in the Pathogenesis of FV3 (Ranavirus sp) in Wood Frogs, Rana sylvatica (Lithobates sylvaticus)",
+    "pi": "Maria Forzan",
+    "org": "University of Wyoming",
+    "ends": "06/30/2028",
+    "amount": "1016399",
+    "new": true,
+    "query": "\"Rana sylvatica\""
+   },
+   {
+    "award": "2540890",
+    "title": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "05/31/2031",
+    "amount": "548298",
+    "new": false,
+    "query": "\"organ preservation\""
+   },
+   {
+    "award": "2346842",
+    "title": "ERI: Single-mode Electromagnetic Resonance (SMER) Heating for the Ultrafast and Uniform Rewarming of Cryopreserved Organs",
+    "pi": "Zhiquan Shu",
+    "org": "University of Washington",
+    "ends": "04/30/2027",
+    "amount": "199867",
+    "new": true,
+    "query": "\"organ preservation\""
+   }
+  ],
+  "nih": [
+   {
+    "award": "5R01DK117425-08",
+    "title": "Organ banking for transplant--kidney cryopreservation by vitrification and novel nanowarming technology",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2027-03-31",
+    "amount": 654121,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R44AI186974-04",
+    "title": "Neonatal and Young Pediatric Kidney Preservation through Nanowarming and Vitrification",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger; Alison Y Ting; Bradley P Weegman",
+    "org": "EXPANSE BIO LLC",
+    "ends": "2027-06-30",
+    "amount": 983076,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5P20GM121342-09",
+    "title": "Ice-free Cryopreservation with Nanowarming for Banking of Viable Meniscal Transplants",
+    "pi": "Shangping  Wang",
+    "org": "CLEMSON UNIVERSITY",
+    "ends": "2028-07-31",
+    "amount": 216571,
+    "new": true,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R01DK132211-04",
+    "title": "Cryopreservation and nanowarming enables whole liver banking for transplantation, cell therapy and biomedical research",
+    "pi": "JOHN C BISCHOF; Erik Brian Finger",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2027-01-31",
+    "amount": 662830,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R44DK136457-03",
+    "title": "Enhanced supercooling for extending non-freezing preservation in preclinical porcine and human donor livers",
+    "pi": "Anthony  Consiglio; MICHAEL John TAYLOR",
+    "org": "SYLVATICA BIOTECH, INC.",
+    "ends": "2027-06-30",
+    "amount": 972116,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "1R61HL185592-01",
+    "title": "Translation of vitrified partial heart transplants from piglets to humans for cryogenic banking",
+    "pi": "Kelvin G.M. Brockbank; Taufiek Konrad Rajab",
+    "org": "KGB ASSOCIATES, INC",
+    "ends": "2027-05-31",
+    "amount": 441905,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "5R01DK136805-03",
+    "title": "Developing pressure-modulated means for high-subzero liver preservation",
+    "pi": "YOED  RABIN",
+    "org": "CARNEGIE-MELLON UNIVERSITY",
+    "ends": "2028-04-30",
+    "amount": 327091,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "1K99HL185895-01",
+    "title": "Engineering Lung Cryopreservation: From Precision-Cut Slices to Whole-Organ Transplantation",
+    "pi": "Zonghu  Han",
+    "org": "UNIVERSITY OF MINNESOTA",
+    "ends": "2028-04-30",
+    "amount": 88948,
+    "new": false,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   },
+   {
+    "award": "2R01HL157803-06A1",
+    "title": "High subzero heart preservation: from zebrafish to mammals",
+    "pi": "Shannon Noella Tessier",
+    "org": "MASSACHUSETTS GENERAL HOSPITAL",
+    "ends": "2030-05-31",
+    "amount": 654910,
+    "new": true,
+    "query": "\"organ banking\" OR nanowarming OR isochoric OR \"partial freezing\" OR supercooling"
+   }
+  ],
+  "errors": [],
+  "frog_awards": [
+   {
+    "award": "2438615",
+    "title": "CAREER: Investigating Host Response in the Pathogenesis of FV3 (Ranavirus sp) in Wood Frogs, Rana sylvatica (Lithobates sylvaticus)",
+    "pi": "Maria Forzan",
+    "org": "University of Wyoming",
+    "ends": "06/30/2028",
+    "amount": "1016399",
+    "new": true,
+    "query": "\"Rana sylvatica\""
+   }
+  ]
+ },
+ "scanned": 13,
+ "kept": 1,
+ "errors": [
+  "openalex: HTTP Error 429: Too Many Requests",
+  "openalex: HTTP Error 429: Too Many Requests",
+  "openalex: HTTP Error 429: Too Many Requests"
+ ],
+ "findings": [
+  {
+   "source": "openalex",
+   "title": "From Static Features to Dynamic Interfacial Adaptability: Unraveling the Structure-Activity Relationship of Antifreeze Peptides for Cryopreservation: A Review",
+   "authors": "Chen Wang, Heng Du, Yuyuan Hu, Jinhong Gao, Ge Bai, Shangde Sun",
+   "venue": "Foods",
+   "year": 2026,
+   "date": "2026-12-23",
+   "doi": "10.3390/foods0004740387",
+   "pmid": "",
+   "abstract": "Freezing-induced structural damage severely limits the quality and functionality of foods and biological materials. Antifreeze (glyco)proteins and peptides (AF(G)Ps) are promising cryoprotectants that suppress ice growth via thermal hysteresis and inhibit ice recrystallization. However, static structural models often fail to fully capture their dynamic interactions with ice. To bridge this gap, this review hierarchically categorizes AF(G)Ps scaffolds, focusing on the thermodynamic and kinetic drivers underlying their adaptive structural changes under cold stress. Crucially, we propose a system-dependent “flexibility-first, fixation-later” framework. While highly rigid AFPs may employ direct “lock-and-key” docking, this hypothesis highlights how many flexible AF(G)Ps leverage initial structural adaptability for thermodynamically favorable desolvation, followed by conformational fixation and water-mediated network formation to match the ice lattice. This interfacial adaptability profoundly influences how AF(G)Ps interact with surrounding matrix macromolecules, translating microscopic molecular recognition into macroscopic cryoprotection. Additionally, we summarize the cutting-edge mu",
+   "url": "https://doi.org/10.3390/foods0004740387",
+   "query": "cryoprotectant",
+   "score": 8,
+   "reasons": [
+    "cryoprotectants",
+    "ice recrystallisation"
+   ],
+   "signal": null,
+   "touches_claims": [
+    "C17"
+   ]
+  }
+ ],
+ "note": "Candidates only. Nothing here has been read, verified or accepted into the corpus. A human decides what, if anything, changes."
+}
